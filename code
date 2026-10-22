@@ -1,0 +1,15 @@
+meridian/
+  README.md                 architecture + the integrity model
+  .gitignore                build artifacts and harness intermediates
+  indexV61.html             the deliverable (4.6MB, committed deliberately)
+  shell.html                template + application code
+  dbV61.json                78 theaters, 1,286 sources
+  db.v60.backup.json        load-bearing — validator check 19 asserts
+                            source retention against it
+  elections.json            31 verified election dates
+  qa_report.json            latest validator output
+  build.js guard.js …       10 pipeline scripts
+  audit.js watch.js …       7 review tools
+  tests61.js strict61.js    39 assertions
+  sweeps/                   93 archived mutation scripts
+  docs/                     status, changelog, data audit
