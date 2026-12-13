@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.tmp
+*.bak
+# local build outputs other than the deployed index.html
+/build/
+/out*.html

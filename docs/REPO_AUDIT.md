@@ -1,5 +1,7 @@
 # MERIDIAN / intel-platformXGL — Repository Audit & Cleanup Plan
 
+> **Status (2026-12-13):** Phases 1–4 and T5.1 are done on branch `claude/focused-edison-03lg8k`. The root holds only the layout in §4, without `archive/`; old versions were deleted and remain in git history. T0.3, T4.4, T5.2, T5.3 and Phase 6 remain open.
+
 *Audited 2026-12-13 against `main` @ `2c0f064` (54 commits, 2026-07-29 → present).*
 
 ---
@@ -97,33 +99,33 @@ Observation/interpretation split (76 theaters) · per-claim sourcing (147) · cl
 ## 5. Task set (in order; each is a separate commit)
 
 ### Phase 0: Decide (needs owner input)
-- [ ] **T0.1** Confirm `dbV61 (2).json` + the live V61 shell are canonical, since that's what's deployed.
-- [ ] **T0.2** Archive policy: **(a)** delete old versions and rely on git history plus a `v61` tag (recommended, since history already holds them), or **(b)** move them to `archive/`.
+- [x] **T0.1** Confirm `dbV61 (2).json` + the live V61 shell are canonical, since that's what's deployed.
+- [x] **T0.2** Archive policy: **(a)** delete old versions and rely on git history plus a `v61` tag (recommended, since history already holds them), or **(b)** move them to `archive/`.
 - [ ] **T0.3** Can the missing V61 tools (C6) be uploaded? If not, recreate only build and guard.
 
 ### Phase 1: Restore a reproducible build
-- [ ] **T1.1** Recover the real V61 shell from the live `indexV61 (2).html` (replace the embedded DB with the token), save it as `src/shell.html`, and verify a byte-identical round-trip (**pre-verified during the audit: extracted shell + `dbV61 (2).json` reproduces the live page exactly**).
-- [ ] **T1.2** Promote `dbV61 (2).json` → `src/db.json`.
-- [ ] **T1.3** Update `build.js` paths, have it write `index.html` directly, and add `--check` mode (rebuild and diff against the committed `index.html`).
-- [ ] **T1.4** Replace the redirect `index.html` with the built page, so Pages serves it with no hop.
+- [x] **T1.1** Recover the real V61 shell from the live `indexV61 (2).html` (replace the embedded DB with the token), save it as `src/shell.html`, and verify a byte-identical round-trip (**pre-verified during the audit: extracted shell + `dbV61 (2).json` reproduces the live page exactly**).
+- [x] **T1.2** Promote `dbV61 (2).json` → `src/db.json`.
+- [x] **T1.3** Update `build.js` paths, have it write `index.html` directly, and add `--check` mode (rebuild and diff against the committed `index.html`).
+- [x] **T1.4** Replace the redirect `index.html` with the built page, so Pages serves it with no hop.
 
 ### Phase 2: Make the guard meaningful
-- [ ] **T2.1** Remove the hard-coded count of 55. Make freshness relative to the newest `as_of` (or opt in via a flag) so the warnings mean something.
-- [ ] **T2.2** Add V61 schema checks: claim, source and relation ids are unique, cross-references resolve, `causation_established === false`, and the enums are valid.
-- [ ] **T2.3** Make `auto_fix_db.js` report-only by default (`--write` to apply), and keep one copy under `scripts/`.
+- [x] **T2.1** Remove the hard-coded count of 55. Make freshness relative to the newest `as_of` (or opt in via a flag) so the warnings mean something.
+- [x] **T2.2** Add V61 schema checks: claim, source and relation ids are unique, cross-references resolve, `causation_established === false`, and the enums are valid.
+- [x] **T2.3** Make `auto_fix_db.js` report-only by default (`--write` to apply), and keep one copy under `scripts/`.
 
 ### Phase 3: Make CI run
-- [ ] **T3.1** Move the workflow to `.github/workflows/`, use Node 20/22, drop `npm ci` (no dependencies) or commit a lockfile, and remove the auto-fix step.
-- [ ] **T3.2** CI = guard + `build --check` (fails if `index.html` drifts from its sources).
+- [x] **T3.1** Move the workflow to `.github/workflows/`, use Node 20/22, drop `npm ci` (no dependencies) or commit a lockfile, and remove the auto-fix step.
+- [x] **T3.2** CI = guard + `build --check` (fails if `index.html` drifts from its sources).
 
 ### Phase 4: Declutter
-- [ ] **T4.1** Delete the 25 groups of byte-identical duplicates.
-- [ ] **T4.2** Remove or archive the old index, shell, db and guard versions per T0.2. Delete `nojekyll`, `index.html.`, `indexbad`, `code` and the `archive/versions` text file.
-- [ ] **T4.3** Move the KMLs to `exports/` and the docs to `docs/`. Add a `.gitignore`.
-- [ ] **T4.4** Tag `v61` before deleting anything.
+- [x] **T4.1** Delete the 25 groups of byte-identical duplicates.
+- [x] **T4.2** Remove or archive the old index, shell, db and guard versions per T0.2. Delete `nojekyll`, `index.html.`, `indexbad`, `code` and the `archive/versions` text file.
+- [x] **T4.3** Move the KMLs to `exports/` and the docs to `docs/`. Add a `.gitignore`.
+- [ ] **T4.4** Tag `v61` before deleting anything. *(Pushing tags is blocked from the cleanup session. Pre-cleanup state = `main` @ `2c0f064`; the owner can run `git tag v61 2c0f064 && git push origin v61`.)*
 
 ### Phase 5: Docs and product polish
-- [ ] **T5.1** Single `README.md`: what the product is, current numbers taken from the db, the build/deploy workflow and the integrity model.
+- [x] **T5.1** Single `README.md`: what the product is, current numbers taken from the db, the build/deploy workflow and the integrity model.
 - [ ] **T5.2** Self-host the fonts (or embed them as base64) so "works offline" is true, or reword the claim.
 - [ ] **T5.3** Add `CHANGELOG.md` and a short "how to cut a release" section.
 
