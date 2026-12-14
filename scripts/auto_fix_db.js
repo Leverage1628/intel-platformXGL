@@ -4,11 +4,13 @@
 //  - esc_history not exactly 10 entries (trims oldest / pads with last value)
 //  - last esc_history entry != esc
 //  - ref URLs missing an http(s):// scheme (prefixes https://)
+// Usage: node scripts/auto_fix_db.js [--db path] [--write]
 // Default is a dry run: MERIDIAN corrects in the open, so data is never rewritten silently.
 const fs = require('fs');
 const path = require('path');
 
-const file = path.resolve(__dirname, '../src/db.json');
+const argDb = process.argv.indexOf('--db');
+const file = argDb > -1 ? path.resolve(process.argv[argDb + 1]) : path.resolve(__dirname, '../src/db.json');
 const write = process.argv.includes('--write');
 const db = JSON.parse(fs.readFileSync(file, 'utf8'));
 const fixes = [];
@@ -38,7 +40,7 @@ fixes.forEach(f => console.log((write ? 'FIXED ' : 'WOULD FIX ') + f));
 if (!fixes.length) { console.log('no mechanical fixes needed'); process.exit(0); }
 if (write) {
   fs.writeFileSync(file, JSON.stringify(out, null, 2) + '\n');
-  console.log('src/db.json rewritten (' + fixes.length + ' fixes). Review the diff before committing.');
+  console.log('db rewritten (' + fixes.length + ' fixes). Review the diff before committing.');
 } else {
   console.log(fixes.length + ' fixes available. Re-run with --write to apply.');
 }

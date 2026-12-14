@@ -7,8 +7,10 @@
     "check": "node scripts/guard.js",
     "build": "node scripts/build.js",
     "build:check": "node scripts/build.js --check",
+    "audit": "node scripts/audit.js",
     "fix": "node scripts/auto_fix_db.js",
-    "ci": "node scripts/build.js --check"
+    "test": "node --test test/pipeline.test.js",
+    "ci": "node scripts/build.js --check && node scripts/audit.js && node --test test/pipeline.test.js"
   },
   "engines": {
     "node": ">=18"

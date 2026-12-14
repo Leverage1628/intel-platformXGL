@@ -1,4 +1,4 @@
-name: Guard and build check
+name: Guard, build check and tests
 on:
   pull_request:
   push:
@@ -15,4 +15,8 @@ jobs:
       - name: Report mechanical data issues (dry run)
         run: npm run fix
       - name: Guard + verify index.html is built from src/
-        run: npm run ci
+        run: npm run build:check
+      - name: Data audit (QUALITY panel drift is reported, not fatal)
+        run: npm run audit
+      - name: Pipeline tests
+        run: npm test

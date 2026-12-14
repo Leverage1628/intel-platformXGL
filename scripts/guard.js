@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // MERIDIAN guard: validation + coverage self-report for src/db.json.
 // Errors block the build (exit 1). Warnings are informational.
-// Usage: node scripts/guard.js [--max-age-days N]   (freshness check vs. today; off by default)
+// Usage: node scripts/guard.js [--db path] [--max-age-days N]   (freshness vs. today is off by default)
 const fs = require('fs');
 const path = require('path');
 
-const DB = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/db.json'), 'utf8'));
+const argDb = process.argv.indexOf('--db');
+const dbFile = argDb > -1 ? path.resolve(process.argv[argDb + 1]) : path.resolve(__dirname, '../src/db.json');
+const DB = JSON.parse(fs.readFileSync(dbFile, 'utf8'));
 const errs = [], warns = [];
 const argAge = process.argv.indexOf('--max-age-days');
 const maxAgeDays = argAge > -1 ? +process.argv[argAge + 1] : null;

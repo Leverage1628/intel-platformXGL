@@ -1,6 +1,6 @@
 # MERIDIAN / intel-platformXGL — Repository Audit & Cleanup Plan
 
-> **Status (2026-12-13):** Phases 1–4 and T5.1 are done on branch `claude/focused-edison-03lg8k`. The root holds only the layout in §4, without `archive/`; old versions were deleted and remain in git history. T0.3, T4.4, T5.2, T5.3 and Phase 6 remain open.
+> **Status (2026-12-14):** Phases 0–5 are done. Phases 1–4 and T5.1 were merged in PR #2; T0.3, T5.2 and T5.3 followed. Open: T4.4 (tag push, owner only) and Phase 6 (analyst work; see the note there).
 
 *Audited 2026-12-13 against `main` @ `2c0f064` (54 commits, 2026-07-29 → present).*
 
@@ -101,7 +101,7 @@ Observation/interpretation split (76 theaters) · per-claim sourcing (147) · cl
 ### Phase 0: Decide (needs owner input)
 - [x] **T0.1** Confirm `dbV61 (2).json` + the live V61 shell are canonical, since that's what's deployed.
 - [x] **T0.2** Archive policy: **(a)** delete old versions and rely on git history plus a `v61` tag (recommended, since history already holds them), or **(b)** move them to `archive/`.
-- [ ] **T0.3** Can the missing V61 tools (C6) be uploaded? If not, recreate only build and guard.
+- [x] **T0.3** Can the missing V61 tools (C6) be uploaded? If not, recreate only build and guard. *Recreated what the data supports: `scripts/audit.js` reproduces the QUALITY panel exactly (8 of 10 checks recomputed; the 2 that need the lost source-organisation list are carried over), and `test/pipeline.test.js` replaces `tests61.js`/`strict61.js` (18 tests). Not recreated: `rollweek.js`, whose weekly-roll rules aren't documented anywhere in the repo, and `sweeps/`, which were one-off data mutations. Upload the originals if they turn up.*
 
 ### Phase 1: Restore a reproducible build
 - [x] **T1.1** Recover the real V61 shell from the live `indexV61 (2).html` (replace the embedded DB with the token), save it as `src/shell.html`, and verify a byte-identical round-trip (**pre-verified during the audit: extracted shell + `dbV61 (2).json` reproduces the live page exactly**).
@@ -126,8 +126,10 @@ Observation/interpretation split (76 theaters) · per-claim sourcing (147) · cl
 
 ### Phase 5: Docs and product polish
 - [x] **T5.1** Single `README.md`: what the product is, current numbers taken from the db, the build/deploy workflow and the integrity model.
-- [ ] **T5.2** Self-host the fonts (or embed them as base64) so "works offline" is true, or reword the claim.
-- [ ] **T5.3** Add `CHANGELOG.md` and a short "how to cut a release" section.
+- [x] **T5.2** Self-host the fonts (or embed them as base64) so "works offline" is true, or reword the claim.
+- [x] **T5.3** Add `CHANGELOG.md` and a short "how to cut a release" section.
 
 ### Phase 6: Data backlog (analyst work, tracked separately)
 - [ ] Items from §3 *Data quality*, ranked as in the STATUS doc.
+
+*Deliberately not automated.* `docs/STATUS.md` says each of these needs authoring or reading sources, and must not be generated, guessed or invented: observation/interpretation splits, per-claim sourcing, claim typing, source independence, falsifiers and escalation weighting. Filling them in by script would produce exactly the false precision the V61 migration exists to prevent. `npm run audit` tracks progress as the work is done.
