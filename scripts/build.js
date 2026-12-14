@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// MERIDIAN builder: src/db.json + src/shell.html -> index.html (single-file deliverable).
+// MERIDIAN builder: src/db.json + src/fonts/ + src/shell.html -> index.html (single-file deliverable).
 // Usage:
 //   node scripts/build.js            run guard, then write index.html
 //   node scripts/build.js out.html   write to another file
@@ -28,8 +28,22 @@ if (shell.split(token).length !== 2) {
   console.error('BUILD ABORTED: src/shell.html must contain the DB token exactly once');
   process.exit(1);
 }
-// Function replacer: avoids String.replace treating "$&" etc. in the data as patterns.
-const out = shell.replace(token, () => 'const DB = ' + JSON.stringify(db) + ';');
+// Fonts: src/fonts/fonts.css with each url(file.woff2) inlined as a data: URI, so the page works offline.
+const fontToken = '/*__MERIDIAN_FONTS__*/';
+if (shell.split(fontToken).length !== 2) {
+  console.error('BUILD ABORTED: src/shell.html must contain the fonts token exactly once');
+  process.exit(1);
+}
+const fontDir = path.join(root, 'src/fonts');
+const fontCss = fs.readFileSync(path.join(fontDir, 'fonts.css'), 'utf8')
+  .replace(/^\/\*[\s\S]*?\*\/\n/, '') // drop the file's header comment
+  .replace(/url\(([^)]+\.woff2)\)/g, (m, f) =>
+    'url(data:font/woff2;base64,' + fs.readFileSync(path.join(fontDir, f)).toString('base64') + ')');
+
+// Function replacers: avoid String.replace treating "$&" etc. in the data as patterns.
+const out = shell
+  .replace(fontToken, () => fontCss)
+  .replace(token, () => 'const DB = ' + JSON.stringify(db) + ';');
 
 if (check) {
   const current = fs.existsSync(outFile) ? fs.readFileSync(outFile, 'utf8') : '';
