@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Reports mechanical problems in src/db.json and, only with --write, fixes them:
 //  - duplicate theater ids (keeps first)
-//  - esc_history not exactly 10 entries (trims oldest / pads with last value)
+//  - esc_history longer than 10 entries (trims oldest); shorter histories are reported, never padded
 //  - last esc_history entry != esc
 //  - ref URLs missing an http(s):// scheme (prefixes https://)
 // Usage: node scripts/auto_fix_db.js [--db path] [--write]
@@ -14,6 +14,7 @@ const file = argDb > -1 ? path.resolve(process.argv[argDb + 1]) : path.resolve(_
 const write = process.argv.includes('--write');
 const db = JSON.parse(fs.readFileSync(file, 'utf8'));
 const fixes = [];
+const manual = [];
 
 const seen = new Set();
 const out = db.filter(d => {
@@ -25,19 +26,18 @@ for (const d of out) {
   let h = Array.isArray(d.esc_history) ? d.esc_history.slice() : [];
   if (h.length > 10) { fixes.push(d.id + ': esc_history trimmed ' + h.length + ' -> 10'); h = h.slice(-10); }
   if (h.length < 10) {
-    fixes.push(d.id + ': esc_history padded ' + h.length + ' -> 10');
-    const last = h.length ? h[h.length - 1] : (typeof d.esc === 'number' ? d.esc : 0);
-    while (h.length < 10) h.push(last);
-  }
-  if (typeof d.esc === 'number' && h[9] !== d.esc) { fixes.push(d.id + ': esc_history last ' + h[9] + ' -> ' + d.esc); h[9] = d.esc; }
-  d.esc_history = h;
+    // Never invent history: padding would fabricate weeks nobody scored.
+    if (h.length || d.hist_real !== false) manual.push(d.id + ': esc_history has ' + h.length + ' of 10 weeks; fill from records by hand (or set hist_real: false if there is none)');
+  } else if (typeof d.esc === 'number' && h[9] !== d.esc) { fixes.push(d.id + ': esc_history last ' + h[9] + ' -> ' + d.esc); h[9] = d.esc; }
+  if (Array.isArray(d.esc_history)) d.esc_history = h;
   for (const r of d.refs || []) {
     if (r.u && !/^https?:\/\//i.test(r.u)) { fixes.push(d.id + ': ref url ' + r.u + ' -> https://' + r.u); r.u = 'https://' + r.u; }
   }
 }
 
 fixes.forEach(f => console.log((write ? 'FIXED ' : 'WOULD FIX ') + f));
-if (!fixes.length) { console.log('no mechanical fixes needed'); process.exit(0); }
+manual.forEach(f => console.log('MANUAL ' + f));
+if (!fixes.length) { console.log(manual.length ? 'no mechanical fixes available' : 'no mechanical fixes needed'); process.exit(0); }
 if (write) {
   fs.writeFileSync(file, JSON.stringify(out, null, 2) + '\n');
   console.log('db rewritten (' + fixes.length + ' fixes). Review the diff before committing.');

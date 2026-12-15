@@ -2,20 +2,32 @@
 
 Newest first. Versions before the December 2026 cleanup were uploaded as built files with no release notes. Entries for them are limited to what the git history and the V61 docs record. Every pre-cleanup file is still in git history at commit `2c0f064`.
 
-## Unreleased
+## V61.1 (2026-12-15)
 
-### Added
-- `scripts/audit.js`: recomputes the QUALITY panel's checks from the data. `--strict` fails if the panel has drifted; `--update` rewrites it. Eight of the ten checks are recomputed exactly. `15_named_but_uncited` and `16_source_unrecoverable` are carried over from the shipped report, because the source-organisation list they need was in a V61 tool that isn't in the repo.
-- `test/pipeline.test.js`: 18 tests (Node's built-in runner, no dependencies) covering guard rejections, the repair script's dry run and `--write`, audit drift and update, and that the build is current, offline and embeds exactly `src/db.json`.
-- `--db` option on `guard.js`, `auto_fix_db.js` and `audit.js`, and `--shell` on `audit.js`, so tooling can run against copies.
-- `docs/CHANGELOG.md` (this file).
+### Content (from the V61.1 upload)
+- **78 theaters**, up from 76: added **Brazil** and **European Union**. Both are not yet assessed: no escalation score or history, and no government, leverage or economic records yet.
+- All 76 existing theaters re-swept (`as_of` from 22 Sep to 13 Dec 2026). Sources grew from 540 to 2,152 and claims from 147 to 150.
+- New fields: `horizon` (scheduled decision points), `horizon_checked` and `completeness_check`. The theater view shows horizon dates and falsifier outcomes, and new evidence statuses (PARTIALLY_DOCUMENTED, CONTESTED, REFUTED).
+- QA report regenerated with new checks: 20, 21, 23 and 24. The QUALITY toolbar button was removed in this version.
 
-### Changed
-- **Fonts are bundled.** Barlow Condensed, Inter and JetBrains Mono (Latin and Latin Extended subsets) live in `src/fonts/` and are inlined by `build.js`. The page now makes no external requests and renders the same offline. It adds about 440 KB. The few Greek and Cyrillic characters fall back to system fonts.
-- CI now runs the audit and the tests as well.
+### Fixed (in the upload, before it shipped)
+- **Economic, Government and Leverage boards crashed for every reader**, and Brazil's and EU's theater pages wouldn't open. Cause: the new theaters had the text `"UNKNOWN"` in `gov`, `leverage` and `econlev`, where the code expects lists. Changed to `[]` (nothing recorded yet), which the page shows as an empty state. These are the only six data changes made to the upload.
+- The QA panel crashed because the new report has no sample `findings` list. It now reads per-check severities from the report.
+- Google Fonts link replaced by the bundled fonts again, so the page stays offline.
 
-### Fixed
-- The **◈ QUALITY** toolbar button used an undefined CSS class and rendered as an unstyled browser button.
+### Tooling
+- `guard.js`: list fields must be lists, which catches the bug above at build time. An empty escalation history is allowed only for theaters marked `hist_real: false`. It reports sources with no `source_type` field separately.
+- `auto_fix_db.js`: no longer pads short escalation histories. Padding would invent weeks nobody scored, so short histories are now reported for manual fixing.
+- `audit.js`: reproduces the V61.1 report. Ten checks are recomputed, all matching. `21_no_horizon` is carried over because its rule isn't recoverable from the data. It notes that 1,933 of 2,152 sources have no `source_type` at all, while `src_unclassified` counts only the 25 explicitly marked `UNKNOWN`.
+- New `scripts/smoke.js` (`npm run smoke`): opens the page offline in Chromium and exercises all 27 boards, the filters, the exports and every tab of all 78 theaters. It fails on any error or external request, and it runs in CI. Run against the uploaded file, it reports all of the bugs above.
+- Tests: 21.
+
+## Pipeline, fonts, audit (PR #3)
+
+- **Fonts are bundled.** Barlow Condensed, Inter and JetBrains Mono (Latin and Latin Extended subsets, OFL) live in `src/fonts/` and are inlined by `build.js`. The page makes no external requests and renders the same offline.
+- `scripts/audit.js` recomputes the QUALITY panel from the data (`--strict` fails on drift, `--update` rewrites it). `test/pipeline.test.js` covers the pipeline. `--db` and `--shell` options added for running tooling against copies.
+- The QUALITY toolbar button used an undefined CSS class, which made it render as a plain browser button. This was fixed, but V61.1 later removed the button.
+- `docs/CHANGELOG.md` added.
 
 ## 2026-12-14: Repository cleanup (PR #2)
 

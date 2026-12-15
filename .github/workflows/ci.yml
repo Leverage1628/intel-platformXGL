@@ -1,4 +1,4 @@
-name: Guard, build check and tests
+name: Guard, build check, tests and browser smoke test
 on:
   pull_request:
   push:
@@ -20,3 +20,7 @@ jobs:
         run: npm run audit
       - name: Pipeline tests
         run: npm test
+      - name: Install Playwright + Chromium (smoke test only)
+        run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - name: Browser smoke test (every board and theater tab, offline)
+        run: npm run smoke

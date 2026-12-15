@@ -1,6 +1,6 @@
 # MERIDIAN
 
-**A strategic intelligence dashboard tracking 76 conflict and pressure theaters across the world — how each one is escalating, what could de-escalate it, and how they connect to each other.**
+**A strategic intelligence dashboard tracking 78 conflict and pressure theaters across the world — how each one is escalating, what could de-escalate it, and how they connect to each other.**
 
 MERIDIAN is a single, self-contained analytical instrument. It opens in any browser, works with no connection, and holds a complete picture of the world's active fault lines in one place: the wars, the standoffs, the economic chokeholds, and the armed actors moving through all of them.
 
@@ -10,7 +10,7 @@ It is built on one conviction — that most intelligence products tell you *what
 
 ## What it covers
 
-**76 theaters**, from the highest-intensity wars to the slow-burning pressure points that rarely make headlines until they break, with **147 contested claims**, **540 cited sources** and **275 typed external relationships** (V61). `npm run check` prints the current counts.
+**78 theaters**, from the highest-intensity wars to the slow-burning pressure points that rarely make headlines until they break, with **150 contested claims**, **2,152 cited sources** and **275 typed external relationships** (V61.1). `npm run check` prints the current counts.
 
 **Armed-actor profiles**, each with its own capabilities, economics and strategic assessment, from national armies to clan militias to private military contractors.
 
@@ -78,6 +78,7 @@ scripts/guard.js         validation + coverage self-report; the build refuses on
 scripts/build.js         src/ -> index.html   (--check verifies without writing)
 scripts/audit.js         recomputes the QUALITY panel's checks (--strict, --update)
 scripts/auto_fix_db.js   reports mechanical data problems (--write applies them)
+scripts/smoke.js         opens every board and theater tab in headless Chromium, offline
 test/                    pipeline tests (node --test, no dependencies)
 exports/                 KML export of the map layers
 docs/                    status, data audit, repository audit, changelog
@@ -91,13 +92,14 @@ npm run check        # guard only
 npm run audit        # does the QUALITY panel still match the data?
 npm run audit -- --update   # if not: refresh the panel's numbers
 npm run build        # guard, then write index.html
-npm test             # 18 pipeline tests
+npm test             # pipeline tests
+npm run smoke        # browser check of every board and tab (needs Playwright)
 git commit src/ index.html
 ```
 
 All scripts accept `--db path` to run against a copy of the data.
 
-CI (`.github/workflows/ci.yml`) runs on every pull request and push to `main`. It runs a dry run of the repair script, the guard, the build check, the audit and the tests. It fails if the committed `index.html` doesn't match a fresh build from `src/`, or if the QUALITY panel has drifted from the data. Merging to `main` publishes through GitHub Pages. Requires Node 18 or later, with no dependencies.
+CI (`.github/workflows/ci.yml`) runs on every pull request and push to `main`. It runs a dry run of the repair script, the guard, the build check, the audit, the tests and the browser smoke test. It fails if the committed `index.html` doesn't match a fresh build from `src/`, or if the QUALITY panel has drifted from the data. Merging to `main` publishes through GitHub Pages. Requires Node 18 or later; the only dependency is Playwright, for the smoke test.
 
 ## Cutting a release
 

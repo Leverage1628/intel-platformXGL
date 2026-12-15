@@ -38,12 +38,13 @@ guardFails('source attached to unknown claim', db => { db[0].refs[0].attached_to
 guardFails('causation_established = true', db => {
   const t = db.find(t => Array.isArray(t.external) && t.external.length); t.external[0].causation_established = true;
 }, /causation_established=true/);
+guardFails('text placeholder in a list field', db => { db[0].gov = 'UNKNOWN'; }, /gov must be a list/);
 guardFails('unparseable as_of', db => { db[0].as_of = 'sometime'; }, /unparseable as_of/);
 
 // ---- auto_fix_db ----
 test('auto_fix is a dry run by default and fixes with --write', () => {
   const db = realDb();
-  db[0].esc_history = db[0].esc_history.slice(0, 7);
+  db[0].esc_history = db[0].esc_history.concat([db[0].esc, db[0].esc]);
   db[1].refs[0].u = 'example.org/report';
   const f = writeDb(db);
   const before = fs.readFileSync(f, 'utf8');
@@ -62,6 +63,30 @@ test('auto_fix is a dry run by default and fixes with --write', () => {
   assert.strictEqual(run('guard.js', '--db', f).status, 0, 'fixed data should pass the guard');
 });
 
+test('auto_fix never invents escalation history', () => {
+  const db = realDb();
+  const partial = db.find(t => t.esc_history.length === 10);
+  partial.esc_history = partial.esc_history.slice(0, 7);
+  const none = db.find(t => t.hist_real === false && !t.esc_history.length);
+  const f = writeDb(db);
+  const r = run('auto_fix_db.js', '--db', f, '--write');
+  assert.match(r.stdout, new RegExp('MANUAL ' + partial.id + ': esc_history has 7 of 10'));
+  const after = JSON.parse(fs.readFileSync(f, 'utf8'));
+  assert.strictEqual(after.find(t => t.id === partial.id).esc_history.length, 7, 'partial history must not be padded');
+  if (none) assert.deepStrictEqual(after.find(t => t.id === none.id).esc_history, [], 'empty history must stay empty');
+});
+
+test('guard allows empty history only for theaters marked hist_real: false', () => {
+  const db = realDb();
+  const t = db.find(t => t.hist_real !== false);
+  t.esc_history = [];
+  const r = run('guard.js', '--db', writeDb(db));
+  assert.strictEqual(r.status, 1);
+  assert.match(r.stdout, new RegExp(t.id + ' esc_history length 0 \\(empty history requires hist_real: false\\)'));
+  t.hist_real = false;
+  assert.strictEqual(run('guard.js', '--db', writeDb(db)).status, 0);
+});
+
 // ---- audit ----
 test('audit matches the QUALITY panel on the committed data', () => {
   const r = run('audit.js', '--strict');
@@ -78,7 +103,7 @@ test('audit --update repairs a stale QUALITY panel and is a no-op when current',
   const shell = path.join(tmpDir, 'shell.html');
   fs.copyFileSync(path.join(root, 'src/shell.html'), shell);
   assert.strictEqual(run('audit.js', '--update', '--shell', shell).status, 0);
-  assert.strictEqual(fs.readFileSync(shell, 'utf8'), fs.readFileSync(path.join(root, 'src/shell.html'), 'utf8'), 'update on current data must not change the shell');
+  assert.strictEqual(fs.readFileSync(shell, 'utf8'), fs.readFileSync(path.join(root, 'src/shell.html'), 'utf8'), 'committed QAREPORT must already be current');
 
   const db = realDb(); db[0].hist_real = !db[0].hist_real; const f = writeDb(db);
   assert.strictEqual(run('audit.js', '--strict', '--db', f, '--shell', shell).status, 1);
