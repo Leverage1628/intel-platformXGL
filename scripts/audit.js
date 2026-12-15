@@ -26,6 +26,8 @@ const rels = DB.flatMap(t => (Array.isArray(t.external) ? t.external : []).map(e
 const unknown = v => v === undefined || v === null || v === 'UNKNOWN';
 const empty = v => v === undefined || v === null || v === 'UNKNOWN' || (Array.isArray(v) && !v.length);
 const ACTIVE = ['active', 'escalating', 'volatile'];
+const MONTHS = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+const asOf = s => { const p = (s || '').split(' '); return p.length === 3 && p[1] in MONTHS ? +new Date(+p[2], MONTHS[p[1]], +p[0]) : null; };
 
 // [check id, severity, finding text, () => ids of failing records]
 const CHECKS = [
@@ -42,10 +44,10 @@ const CHECKS = [
       [].concat(e.relationship_type).includes('UNKNOWN'))).map(([, e]) => e.relation_id)],
   ['1_documented_no_source', 'HIGH', 'Claim classed DOCUMENTED but has no source attached at claim level.',
     () => claims.filter(([, c]) => c.evidence_status === 'DOCUMENTED' && !(c.sources || []).length).map(([, c]) => c.claim_id)],
-  // Matches the original tool: counts sources explicitly marked UNKNOWN. Sources with no
-  // source_type field at all are reported separately below (not part of the page report).
+  // Counts sources marked UNKNOWN *and* sources with no source_type at all (V61.1's report
+  // counted only the former, which hid 1,933 untyped sources).
   ['src_unclassified', 'LOW', 'Source type not classified.',
-    () => sources.filter(([, r]) => r.source_type === 'UNKNOWN').map(([, r]) => r.source_id)],
+    () => sources.filter(([, r]) => unknown(r.source_type)).map(([, r]) => r.source_id)],
   ['hist_backfilled', 'LOW', 'Escalation history is back-filled. V60/V61 suppress the chart for this theater.',
     () => DB.filter(t => t.hist_real === false && (t.esc_history || []).length).map(t => t.id)],
   ['20_escalation_unscored', 'MEDIUM', 'Escalation score not yet assessed.',
@@ -54,6 +56,9 @@ const CHECKS = [
     () => DB.filter(t => empty(t.information_gaps)).map(t => t.id)],
   ['24_completeness_check_missing', 'LOW', 'Completeness check not run for this theater.',
     () => DB.filter(t => !t.completeness_check).map(t => t.id)],
+  ['25_sweep_lagging', 'LOW', 'Data more than 7 days older than the newest theater in this database: not re-swept in the latest pass.',
+    () => { const t = DB.map(d => [d.id, asOf(d.as_of)]).filter(([, x]) => x); const newest = Math.max(...t.map(([, x]) => x));
+      return t.filter(([, x]) => (newest - x) / 864e5 > 7).map(([id]) => id); }],
 ];
 const SEV = Object.fromEntries(CHECKS.map(c => [c[0], c[1]]));
 // Severities of checks this tool carries but can't recompute.
@@ -122,7 +127,7 @@ for (const [check] of CHECKS) {
 for (const check of carried) {
   console.log('  ' + check.padEnd(30) + String(embedded.by_check[check]).padStart(5) + '   (carried from embedded report, not recomputed)');
 }
-if (untyped) console.log('  NOTE ' + untyped + ' of ' + totals.sources + ' sources have no source_type field at all (not counted by src_unclassified).');
+if (untyped) console.log('  NOTE ' + untyped + ' of ' + totals.sources + ' sources have no source_type field at all (counted in src_unclassified).');
 if (embedded) {
   for (const k of Object.keys(totals)) {
     if (embedded.totals[k] !== totals[k]) drift.push('totals.' + k + ' (page ' + embedded.totals[k] + ', data ' + totals[k] + ')');

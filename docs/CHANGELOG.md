@@ -15,10 +15,16 @@ Newest first. Versions before the December 2026 cleanup were uploaded as built f
 - The QA panel crashed because the new report has no sample `findings` list. It now reads per-check severities from the report.
 - Google Fonts link replaced by the bundled fonts again, so the page stays offline.
 
+### Owner decisions applied
+- **Quality** button restored in the toolbar.
+- Header no longer uses hand-typed labels ("WEEK 16 · 16 JUL 2026", "15 SEP 2026 · WK25", "v60"). It now shows **DATA TO / UPDATED** plus the newest `as_of` in the data, computed when the page loads, and **v61.1**. The undocumented week numbering was dropped rather than guessed.
+- `src_unclassified` now counts sources with no `source_type` at all, as well as those marked `UNKNOWN`: 1,958, up from 25.
+- New QA check `25_sweep_lagging`: theaters more than 7 days older than the newest theater (59). The panel now shows 2,614 findings. Refreshing those theaters is research work and isn't automated.
+
 ### Tooling
 - `guard.js`: list fields must be lists, which catches the bug above at build time. An empty escalation history is allowed only for theaters marked `hist_real: false`. It reports sources with no `source_type` field separately.
 - `auto_fix_db.js`: no longer pads short escalation histories. Padding would invent weeks nobody scored, so short histories are now reported for manual fixing.
-- `audit.js`: reproduces the V61.1 report. Ten checks are recomputed, all matching. `21_no_horizon` is carried over because its rule isn't recoverable from the data. It notes that 1,933 of 2,152 sources have no `source_type` at all, while `src_unclassified` counts only the 25 explicitly marked `UNKNOWN`.
+- `audit.js`: reproduces the V61.1 report: ten checks recomputed, all matching as uploaded. `21_no_horizon` is carried over because its rule isn't recoverable from the data. Adds a per-check severity map so the panel can colour checks.
 - New `scripts/smoke.js` (`npm run smoke`): opens the page offline in Chromium and exercises all 27 boards, the filters, the exports and every tab of all 78 theaters. It fails on any error or external request, and it runs in CI. Run against the uploaded file, it reports all of the bugs above.
 - Tests: 21.
 
