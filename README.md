@@ -1,6 +1,6 @@
 # MERIDIAN
 
-**A strategic intelligence dashboard tracking 76 conflict and pressure theaters across the world — how each one is escalating, what could de-escalate it, and how they connect to each other.**
+**A strategic intelligence dashboard tracking 78 conflict and pressure theaters across the world — how each one is escalating, what could de-escalate it, and how they connect to each other.**
 
 MERIDIAN is a single, self-contained analytical instrument. It opens in any browser, works with no connection, and holds a complete picture of the world's active fault lines in one place: the wars, the standoffs, the economic chokeholds, and the armed actors moving through all of them.
 
@@ -10,7 +10,7 @@ It is built on one conviction — that most intelligence products tell you *what
 
 ## What it covers
 
-**76 theaters**, from the highest-intensity wars to the slow-burning pressure points that rarely make headlines until they break, with **147 contested claims**, **540 cited sources** and **275 typed external relationships** (V61). `npm run check` prints the current counts.
+**78 theaters**, from the highest-intensity wars to the slow-burning pressure points that rarely make headlines until they break, with **150 contested claims**, **2,152 cited sources** and **275 typed external relationships** (V61.1). `npm run check` prints the current counts.
 
 **Armed-actor profiles**, each with its own capabilities, economics and strategic assessment, from national armies to clan militias to private military contractors.
 
@@ -61,7 +61,7 @@ That lens is applied evenly. It is as interested in the internal periphery that 
 
 ## Using it
 
-Open the file in any browser. No installation, no account, no connection required (offline, the display fonts fall back to system fonts). Every board is reachable from the top navigation; every theater card expands into its full history, escalation read, competing interpretations, sourcing, and cross-border links.
+Open the file in any browser. No installation, no account, no connection required. Every board is reachable from the top navigation; every theater card expands into its full history, escalation read, competing interpretations, sourcing, and cross-border links.
 
 The whole thing is one file by design — so it can be archived, carried, or read offline as a complete snapshot of a moment in the world.
 
@@ -70,14 +70,18 @@ The whole thing is one file by design — so it can be archived, carried, or rea
 ## Repository layout
 
 ```
-index.html            the deliverable, built from src/ and served by GitHub Pages
-src/db.json           all theater data: the single source of truth (edit here)
-src/shell.html        engine, boards, CSS and UI; holds the token  const DB = /*__MERIDIAN_DB__*/;
-scripts/guard.js      validation + coverage self-report; the build refuses on errors
-scripts/build.js      merges db.json into shell.html -> index.html (--check verifies without writing)
-scripts/auto_fix_db.js  reports mechanical data problems; --write applies them
-exports/              KML export of the map layers
-docs/                 V61 status, data audit, repository audit
+index.html               the deliverable, built from src/ and served by GitHub Pages
+src/db.json              all theater data: the single source of truth (edit here)
+src/shell.html           engine, boards, CSS, UI; build tokens for the data and the fonts
+src/fonts/               bundled woff2 fonts (OFL), inlined at build time
+scripts/guard.js         validation + coverage self-report; the build refuses on errors
+scripts/build.js         src/ -> index.html   (--check verifies without writing)
+scripts/audit.js         recomputes the QUALITY panel's checks (--strict, --update)
+scripts/auto_fix_db.js   reports mechanical data problems (--write applies them)
+scripts/smoke.js         opens every board and theater tab in headless Chromium, offline
+test/                    pipeline tests (node --test, no dependencies)
+exports/                 KML export of the map layers
+docs/                    status, data audit, repository audit, changelog
 ```
 
 ## Workflow
@@ -85,13 +89,29 @@ docs/                 V61 status, data audit, repository audit
 ```
 edit src/db.json and/or src/shell.html
 npm run check        # guard only
+npm run audit        # does the QUALITY panel still match the data?
+npm run audit -- --update   # if not: refresh the panel's numbers
 npm run build        # guard, then write index.html
+npm test             # pipeline tests
+npm run smoke        # browser check of every board and tab (needs Playwright)
 git commit src/ index.html
 ```
 
-CI (`.github/workflows/ci.yml`) runs on every pull request and push to `main`. It runs the guard and `npm run ci`, which fails if the committed `index.html` doesn't match a fresh build from `src/`. Merging to `main` publishes through GitHub Pages; no build step runs on GitHub's side. Requires Node 18 or later, with no dependencies.
+All scripts accept `--db path` to run against a copy of the data.
+
+CI (`.github/workflows/ci.yml`) runs on every pull request and push to `main`. It runs a dry run of the repair script, the guard, the build check, the audit, the tests and the browser smoke test. It fails if the committed `index.html` doesn't match a fresh build from `src/`, or if the QUALITY panel has drifted from the data. Merging to `main` publishes through GitHub Pages. Requires Node 18 or later; the only dependency is Playwright, for the smoke test.
+
+## Cutting a release
+
+1. Make the data and template edits, then `npm run audit -- --update` and `npm run build`.
+2. `npm run ci` must pass.
+3. Add an entry under *Unreleased* in `docs/CHANGELOG.md`, renamed to the version (e.g. `V62`).
+4. Open a pull request into `main`. Once CI is green, merge it; Pages redeploys in about a minute.
+5. Optionally tag it: `git tag v62 && git push origin v62`.
 
 Older builds (V12 to V61 snapshots, previous shells, dbs and guards) were removed in the December 2026 cleanup. They remain in git history at commit `2c0f064`, e.g. `git show 2c0f064:"indexV60.html"`.
+
+Fonts: Barlow Condensed, Inter and JetBrains Mono, under the SIL Open Font License 1.1 (see `src/fonts/OFL-*.txt`).
 
 ---
 

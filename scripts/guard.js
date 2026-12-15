@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // MERIDIAN guard: validation + coverage self-report for src/db.json.
 // Errors block the build (exit 1). Warnings are informational.
-// Usage: node scripts/guard.js [--max-age-days N]   (freshness check vs. today; off by default)
+// Usage: node scripts/guard.js [--db path] [--max-age-days N]   (freshness vs. today is off by default)
 const fs = require('fs');
 const path = require('path');
 
-const DB = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/db.json'), 'utf8'));
+const argDb = process.argv.indexOf('--db');
+const dbFile = argDb > -1 ? path.resolve(process.argv[argDb + 1]) : path.resolve(__dirname, '../src/db.json');
+const DB = JSON.parse(fs.readFileSync(dbFile, 'utf8'));
 const errs = [], warns = [];
 const argAge = process.argv.indexOf('--max-age-days');
 const maxAgeDays = argAge > -1 ? +process.argv[argAge + 1] : null;
@@ -20,10 +22,20 @@ const req = ['id', 'cat', 'region', 'subregion', 'name', 'sev', 'status', 'esc',
 DB.forEach(d => { const miss = req.filter(k => d[k] === undefined); if (miss.length) errs.push(d.id + ' missing: ' + miss.join(',')); });
 DB.forEach(d => {
   const h = d.esc_history || [];
-  if (h.length !== 10) errs.push(d.id + ' esc_history length ' + h.length);
+  // A theater with no recorded history yet (hist_real === false) may carry an empty history:
+  // an honest absence. Anything else must be a full 10-week window ending at the current score.
+  if (!h.length && d.hist_real === false) return;
+  if (h.length !== 10) errs.push(d.id + ' esc_history length ' + h.length + (h.length ? '' : ' (empty history requires hist_real: false)'));
   else if (h[h.length - 1] !== d.esc) errs.push(d.id + ' esc/history desync: esc=' + d.esc + ' last=' + h[h.length - 1]);
 });
 DB.forEach(d => { if (!d.offmap && (d.lat == null || d.lon == null || Math.abs(d.lat) > 90 || Math.abs(d.lon) > 180)) errs.push(d.id + ' bad coords'); });
+// List fields the UI iterates (.map/.forEach): a text placeholder such as "UNKNOWN" crashes
+// whole boards. Use [] for "nothing recorded yet".
+const LIST_FIELDS = ['esc_history', 'leverage', 'gov', 'diplomacy', 'econlev', 'external', 'pipeline', 'patterns',
+  'refs', 'log', 'spill', 'information_gaps', 'audit_trail', 'horizon', 'monitors'];
+DB.forEach(d => LIST_FIELDS.forEach(k => {
+  if (d[k] != null && !Array.isArray(d[k])) errs.push(d.id + ' ' + k + ' must be a list, got ' + JSON.stringify(d[k]).slice(0, 40) + ' (use [] if nothing is recorded)');
+}));
 const stg = ['mine', 'process', 'mid', 'end'];
 DB.forEach(d => (d.pipeline || []).forEach(p => { if (!stg.includes(p.stage)) errs.push(d.id + ' bad pipeline stage ' + p.stage); }));
 DB.forEach(d => (d.refs || []).forEach(r => { if (!r.t || !r.u || !/^https?:\/\//.test(r.u)) errs.push(d.id + ' malformed ref ' + (r.source_id || '')); }));
@@ -63,7 +75,8 @@ console.log('  inline sources  ' + count(d => d.refs && d.refs.length) + '/' + n
 console.log('  human ledger    ' + count(d => d.human) + '/' + n);
 const unk = (list, key) => list.filter(([, x]) => x[key] === 'UNKNOWN' || x[key] === undefined).length;
 console.log('  claim_type UNKNOWN        ' + unk(claims, 'claim_type') + '/' + claims.length);
-console.log('  source_type UNKNOWN       ' + unk(sources, 'source_type') + '/' + sources.length);
+console.log('  source_type UNKNOWN       ' + sources.filter(([, r]) => r.source_type === 'UNKNOWN').length + '/' + sources.length +
+  '   (no source_type field: ' + sources.filter(([, r]) => r.source_type === undefined).length + ')');
 console.log('  relationship_type UNKNOWN ' + rels.filter(([, e]) => !e.relationship_type || [].concat(e.relationship_type).includes('UNKNOWN')).length + '/' + rels.length);
 
 // ---------- FRESHNESS ----------
