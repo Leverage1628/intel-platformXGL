@@ -589,9 +589,11 @@
     "t": "Crisis Group via ecoi.net · Chad blames Sudan’s army for strikes on convoy (Aug 2026, date unread)",
     "u": "https://www.ecoi.net/en/document/2144351.html",
     "source_id": "SUD-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ecoi.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "CONSOLIDATED_RECORD",
+    "source_interest": [
+     "unknown"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ecoi.net\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Africanews (AP) · UAE accused of training Colombian mercenaries and RSF to fight in Sudan: HRW (7 Dec 2026) — headline only",
@@ -670,9 +672,12 @@
     "t": "Daily News Egypt (Africa) · Sudan sanctions: 2-month UN rollover as US overhaul fails (11 Dec 2026; pre-vote)",
     "u": "https://africa.dailynewsegypt.com/sudan-sanctions-un-rollover-russia/",
     "source_id": "SUD-SRC-010",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"africa.dailynewsegypt.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"africa.dailynewsegypt.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Sudan Tribune · US drops push for nationwide Sudan arms embargo, targets drones in UN draft (8 Dec 2026)",
@@ -710,9 +715,12 @@
     "t": "Sudan Horizon · Security Council to hold crucial vote on December 10 to extend Darfur sanctions (5 Dec 2026) — unnamed diplomatic sources",
     "u": "https://sudanhorizon.com/security-council-to-hold-crucial-vote-on-december-10-to-extend-darfur-sanctions/",
     "source_id": "SUD-SRC-014",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"sudanhorizon.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"sudanhorizon.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Sudan Tribune · RSF-aligned coalition says international Quintet agreed to send delegation to Nyala (Nov 2026) — headline only",
@@ -966,9 +974,12 @@
     "t": "FEWS NET · Sudan Food Security Outlook, February 2026",
     "u": "https://fews.net/east-africa/sudan/food-security-outlook/february-2026",
     "source_id": "SUD-SRC-039",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fews.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "GOVERNMENT",
+    "source_interest": [
+     "political",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fews.net\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Arab News · 'If RSF actions in El-Fasher are not genocide, then what is?' Sudan's UN ambassador interview",
@@ -3048,17 +3059,23 @@
     "t": "Madar · Mali : huit passagers tués par un engin explosif sur l’axe Tonka-Goundam (citing Studio Tamani; 5 Dec 2026)",
     "u": "https://fr.madar.mr/actualites/sahel/mali-tonka-goundam-road-explosive-device-eight-passengers-killed-women-children-jnim-blockade-19-civilians-20261205",
     "source_id": "MAL-SRC-009",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fr.madar.mr\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fr.madar.mr\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Quartz Afrique (citing RFI) · Le Jnim impose un blocus à Tonka (30 Nov 2026)",
     "u": "https://fr.qz.com/jnim-blocus-tonka-tombouctou-mali-armee-africa-corps-113026",
     "source_id": "MAL-SRC-010",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fr.qz.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fr.qz.com\" via parent \"qz.com\" (source_map: parent domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "RFI via Shango Media · Mali : série d’attaques jihadistes contre l’armée et au domicile de Youssouf Toloba, chef militaire dozo (1 Dec 2026)",
@@ -4109,9 +4126,12 @@
     "t": "SBS News (AFP) · Armed attack in western Niger border region leaves at least 38 dead (14 Nov 2026)",
     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008845576",
     "source_id": "NIG-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"news.sbs.co.kr\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"news.sbs.co.kr\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The Open Press · Gunmen kill at least 38 in Niger market convoy ambush (updated 14 Nov 2026)",
@@ -5731,9 +5751,12 @@
     "t": "Adom Online · Ghana tag page (3 Dec 2026) — headlines only",
     "u": "https://www.adomonline.com/tag/ghana/",
     "source_id": "GHA-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"adomonline.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"adomonline.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Critical Threats · Africa File: Niger Thwarts Coup; Sudanese Civil War Threatens to Regionalize; New Government Offensives in Eastern DRC (3 Sep 2026)",
@@ -6651,9 +6674,12 @@
     "t": "FEWS NET · Cote d'Ivoire Context Report, May 2026",
     "u": "https://fews.net/west-africa/cote-divoire/special-report/may-2026",
     "source_id": "COT-SRC-017",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fews.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "GOVERNMENT",
+    "source_interest": [
+     "political",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fews.net\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "NUPI · Ghana and Cote d'Ivoire: Geopolitical upheaval and democracy under strain, Report 2/2026",
@@ -7582,17 +7608,23 @@
     "t": "Thairath · Nigerian Air Force mistaken attack hits market, death toll exceeds 100 (13 Apr 2026)",
     "u": "https://en.thairath.co.th/news/foreign/2926484",
     "source_id": "NIGE-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"en.thairath.co.th\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"en.thairath.co.th\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "AP via CFJC Today · Some 100 people killed in mistaken air force attack on Nigerian market (12 Apr 2026)",
     "u": "https://cfjctoday.com/2026/04/12/some-100-people-killed-in-mistaken-air-force-attack-on-nigerian-market/",
     "source_id": "NIGE-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"cfjctoday.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"cfjctoday.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "allAfrica · Over 50 killed in accidental bombing at Borno-Yobe border market (12 Apr 2026)",
@@ -7664,9 +7696,12 @@
     "t": "Arise TV · Nigerian political parties mobilise over 350,000 polling agents ahead of 2027 elections (Dec 2026)",
     "u": "https://www.arise.tv/nigerian-political-parties-mobilise-over-350000-polling-agents-ahead-of-2027-elections/",
     "source_id": "NIGE-SRC-009",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"arise.tv\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"arise.tv\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "ThisDay · 2027: INEC urges parties to deploy polling agents of proven integrity (6 Dec 2026)",
@@ -7732,9 +7767,12 @@
     "t": "TheNigeriaLawyer · \"Tinubu Must Come\" supporters clash with \"Tinubu Must Go\" — INEC warns as violence, threats spread ahead of 2027 elections (24 Oct 2026)",
     "u": "https://thenigerialawyer.com/tinubu-must-come-supporters-clash-with-tinubu-must-go-inec-warns-as-violence-threats-spread-ahead-of-2027-elections/",
     "source_id": "NIGE-SRC-016",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"thenigerialawyer.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"thenigerialawyer.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "ThisDay · ADC Campaign: Tinubu Will Lose Election Despite Intimidation, Judicial Manipulation (9 Nov 2026) — headline only",
@@ -8904,9 +8942,12 @@
     "t": "WHBL (Reuters) · Congo rebels pause southern advance towards strategic city after key gains (1 Dec 2026)",
     "u": "https://whbl.com/2026/12/01/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains/",
     "source_id": "DRC-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"whbl.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"whbl.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Nile Post (Reuters) · Rebels capture key town in eastern DR Congo in renewed push (30 Nov 2026)",
@@ -8931,9 +8972,12 @@
     "t": "Daily News Egypt · DR Congo and Uganda vow diplomacy 3 days after summons (27 Nov 2026)",
     "u": "https://africa.dailynewsegypt.com/dr-congo-and-uganda-diplomacy/",
     "source_id": "DRC-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"africa.dailynewsegypt.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"africa.dailynewsegypt.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "ChimpReports · DRC army retakes Kalonge as Kabila’s rebels capture Luvungi near Uvira (Nov 2026) — headline only",
@@ -10375,9 +10419,12 @@
     "t": "WLRN · Missing Salvadoran soldiers, postponed elections cast a darker gang pall over Haiti (21 Oct 2026)",
     "u": "https://www.wlrn.org/americas/2026-10-21/missing-salvadoran-soldiers-postponed-elections-cast-a-darker-gang-pall-over-haiti",
     "source_id": "HAI-SRC-020",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"wlrn.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"wlrn.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "US News / Reuters · Bukele says military operation launched to rescue Salvadorans held by gangs in Haiti (21 Oct 2026)",
@@ -11328,9 +11375,12 @@
     "t": "Caribbean National Weekly · Jamaica’s next general election: what the Constitution actually says",
     "u": "https://www.caribbeannationalweekly.com/news/jamaica-next-general-election-what-the-constitution-actually-says/",
     "source_id": "JAM-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"caribbeannationalweekly.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"caribbeannationalweekly.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Inter-Parliamentary Union Parline · Jamaica House of Representatives election, 3 September 2025",
@@ -11390,9 +11440,12 @@
     "t": "Caribbean National Weekly · Jamaica records less than 700 murders in 2025 for first time in over 30 years (2 Jan 2026)",
     "u": "https://www.caribbeannationalweekly.com/news/jamaica-records-less-than-700-murders-in-2025-for-first-time-in-over-30-years/",
     "source_id": "JAM-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"caribbeannationalweekly.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"caribbeannationalweekly.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Caribbean Life · Caribbean Roundup: Barbados, Guyana, Haiti and Jamaica (Aug 2026)",
@@ -12152,9 +12205,12 @@
     "t": "Reuters via CNBC Africa · ANC narrowly leads DA in early South Africa municipal election results — 28% counted (5 Nov 2026)",
     "u": "https://www.cnbcafrica.com/2026/anc-narrowly-leads-da-in-early-south-africa-municipal-election-results",
     "source_id": "SOU-SRC-009",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"cnbcafrica.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"cnbcafrica.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · South Africans vote in local elections seen as test for embattled ANC — IEC figures, Johannesburg and eThekwini (4 Nov 2026)",
@@ -13480,9 +13536,12 @@
     "t": "Reuters (Colleen Howe) via BOE Report · Oil rises from two-month low as Hormuz shipping attacks offset Iran truce hopes — Brent $92.20 (11 Nov 2026, 01:19 GMT)",
     "u": "https://boereport.com/2026/11/10/oil-rises-from-two-month-low-as-hormuz-shipping-attacks-offset-iran-truce-hopes/",
     "source_id": "IRA-SRC-022",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"boereport.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"boereport.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Forbes (Conor Murray) · Vance Blames Republican Midterm Losses On Iran War (4 Nov 2026)",
@@ -13521,9 +13580,12 @@
     "t": "ABC7 / AP · US conducts strikes in Strait of Hormuz; Netanyahu pushed Trump for more Iran strikes, officials tell AP (Nov 2026)",
     "u": "https://abc7news.com/post/us-iran-war-news-israels-benjamin-netanyahu-wants-donald-trump-administration-carry-new-strikes-officials-tell-ap/20009648/",
     "source_id": "IRA-SRC-026",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"abc7news.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"abc7news.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The National · Araghchi says Strait of Hormuz will stay closed until US agrees to Iran’s terms (21 Oct 2026)",
@@ -13559,9 +13621,12 @@
     "t": "Business Today · US-Iran: $6 billion frozen funds and secret nuclear inspection in new peace proposal (20 Oct 2026)",
     "u": "https://www.businesstoday.in/world/story/us-iran-breakthrough-this-week-6-billion-frozen-funds-secret-nuclear-inspection-in-new-peace-proposal-562651-2026-10-20",
     "source_id": "IRA-SRC-030",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"businesstoday.in\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"businesstoday.in\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The New Arab · Exclusive: breakthrough expected in US-Iran mediation efforts (19 Oct 2026)",
@@ -14690,9 +14755,12 @@
     "t": "YubaNet (Human Rights Watch) · Lebanon: UN finds serious crimes during hostilities (1 Dec 2026)",
     "u": "https://yubanet.com/world/lebanon-un-finds-serious-crimes-during-hostilities/",
     "source_id": "LEB-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"yubanet.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"yubanet.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Carnegie Middle East Center · An extension under fire (13 Mar 2026) — analysis",
@@ -14711,7 +14779,7 @@
     "source_id": "LEB-SRC-008",
     "source_type": "UNKNOWN",
     "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"english.alarabiya.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type_basis": "Domain \"english.alarabiya.net\" is a state-owned or state-run outlet. The taxonomy has no state-media type, so it is left UNKNOWN for an analyst rather than classed as journalism."
    },
    {
     "t": "Arab News · Israel strikes eastern Lebanon near Syrian border, says it targeted weapons bound for Hezbollah (16 Nov 2026)",
@@ -16982,17 +17050,23 @@
     "t": "RBC-Ukraine · Putin administration says Russia ready to exchange 1,175 prisoners of war (2 Dec 2026)",
     "u": "https://newsukraine.rbc.ua/news/putin-administration-says-russia-ready-to-1796219627.html",
     "source_id": "UKR-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"newsukraine.rbc.ua\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"newsukraine.rbc.ua\" via parent \"rbc.ua\" (source_map: parent domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "UA.News · The Coordination Headquarters refuted Medinsky’s allegations regarding the prisoner exchange (2 Dec 2026)",
     "u": "https://ua.news/en/war-vs-rf/koordshtab-sprostuvav-zvinuvachennia-medinskogo-shchodo-obminu-polonenimi",
     "source_id": "UKR-SRC-008",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ua.news\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ua.news\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Kyiv Post · Kremlin says Russia-Ukraine prisoner exchange in “final stages” (19 Nov 2026)",
@@ -17028,9 +17102,12 @@
     "t": "Lokmat Times (ANI) · Zelenskyy appoints spy chief Budanov as top aide, replacing Yermak after corruption scandal (2 Jan 2026)",
     "u": "https://www.lokmattimes.com/international/zelenskyy-appoints-spy-chief-budanov-as-top-aide-replacing-yermak-after-corruption-scandal",
     "source_id": "UKR-SRC-012",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"lokmattimes.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"lokmattimes.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Euromaidan Press · Ukraine, Russia could hold largest prisoner exchange of war before winter holidays, Kushner says (26 Nov 2026)",
@@ -17091,9 +17168,12 @@
     "t": "Reuters (Colleen Howe) via BOE Report · Oil rises from two-month low as Hormuz shipping attacks offset Iran truce hopes — Brent $92.20 (11 Nov 2026, 01:19 GMT)",
     "u": "https://boereport.com/2026/11/10/oil-rises-from-two-month-low-as-hormuz-shipping-attacks-offset-iran-truce-hopes/",
     "source_id": "UKR-SRC-018",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"boereport.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"boereport.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Kyiv Independent · \"Large-scale\" prisoner exchange agreed as 2nd day of Abu Dhabi talks concludes, Umerov says (11 Nov 2026, 14:54 UTC)",
@@ -18240,9 +18320,12 @@
     "t": "Arab News Pakistan · Pakistan president appoints Field Marshal Asim Munir as first chief of defense forces (Dec 2025) — headline only",
     "u": "https://www.arabnews.pk/node/2625012",
     "source_id": "PAK-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"arabnews.pk\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"arabnews.pk\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "FDD’s Long War Journal (Will Selber) · Taliban–Pakistan border clashes continue, TTP attack kills 10 Pakistani police (12 Nov 2026)",
@@ -18259,17 +18342,23 @@
     "t": "KSAT (AP) · Pakistan vows to proceed with US-Iran diplomacy and urges Afghanistan to act on terrorism (16 Nov 2026) — headline only",
     "u": "https://ksat.com/news/world/2026/11/16/pakistan-vows-to-proceed-with-us-iran-diplomacy-and-urges-afghanistan-to-act-on-terrorism",
     "source_id": "PAK-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ksat.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ksat.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Dawn (A.K. Wazir, Ibrahim Shinwari) via Asia News Network · Pakistan warns Kabul of \"unbearable punishment\" as clashes persist along border — Zangali post, Torkham, Angoor Adda (2 Nov 2026)",
     "u": "https://asianews.network/pakistan-warns-kabul-of-unbearable-punishment-as-clashes-persist-along-border/",
     "source_id": "PAK-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"asianews.network\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"asianews.network\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "CommandEleven Intelligence (substack, South Asia Desk) · Pakistan and the Taliban After Kandahar — SINGLE-SOURCE, self-described as uncorroborated (1 Nov 2026)",
@@ -20128,25 +20217,34 @@
     "t": "Mississippi Today · Colom wins: Mississippi picks another senator (11 Nov 2026)",
     "u": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/",
     "source_id": "USP-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"mississippitoday.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"mississippitoday.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "WLOX (WLBT) · Sen. Cindy Hyde-Smith concedes defeat to Scott Colom (11 Nov 2026)",
     "u": "https://www.wlox.com/2026/11/12/i-respect-decision-sen-cindy-hyde-smith-concedes-defeat-scott-colom/",
     "source_id": "USP-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"wlox.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"wlox.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Fox10 (WLBT) · MS Secretary of State releases final election numbers (13 Nov 2026)",
     "u": "https://www.fox10tv.com/2026/11/14/ms-secretary-state-releases-final-election-numbers/",
     "source_id": "USP-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fox10tv.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fox10tv.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "NBC News · Highlights: Republicans win Louisiana runoff races in final 2026 House elections (12 Dec 2026)",
@@ -20185,17 +20283,23 @@
     "t": "Fox 8 WVUE · Louisiana runoff results: Firment, Miguez win (12 Dec 2026)",
     "u": "https://www.fox8live.com/2026/12/12/louisiana-runoff-results-firment-miguez-win-mayors-parish-president-decided/",
     "source_id": "USP-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fox8live.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fox8live.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "States Newsroom (Louisiana Illuminator) · Democrat Pat Moore’s funding outpaces Republican Gabe Firment in 5th District race (3 Dec 2026)",
     "u": "https://www.newsfromthestates.com/node/440918",
     "source_id": "USP-SRC-008",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"newsfromthestates.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"newsfromthestates.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Axios New Orleans · 2 Louisiana House seats still up in the air (6 Nov 2026)",
@@ -20212,9 +20316,12 @@
     "t": "Louisiana Illuminator · 5th, 6th District runoff candidates say they’ve seen surge in campaign donations (17 Nov 2026)",
     "u": "https://lailluminator.com/2026/11/17/congress-runoff-donations/",
     "source_id": "USP-SRC-010",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"lailluminator.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"lailluminator.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Yahoo News · Lots of 2026 midterm races haven’t been called yet — Alaska Peltola +637 at 74%, Mississippi Colom +2,536 at 97%, House 254 D (9 Nov 2026, 23:58 UTC)",
@@ -20239,9 +20346,12 @@
     "t": "NBC Chicago / NBC News · Midterm results: which races still haven’t been called — Senate 54–44, House 258–177, Mississippi 43 votes, Alaska 1,677 (upd. 4 Nov 2026)",
     "u": "https://www.nbcchicago.com/news/local/election-2026-which-races-still-havent-been-called-and-what-states-flipped-seats-mississippi-alaska-election-results/4012174/",
     "source_id": "USP-SRC-013",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"nbcchicago.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"nbcchicago.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "AP via PBS NewsHour (Nicholas Riccardi) · What’s going on with Dan Sullivan and Dan Sullivan? The Alaska Senate litigation, explained (24 Oct 2026)",
@@ -20403,9 +20513,12 @@
     "t": "Votebeat · Supreme Court blocks Trump's proposed mail ballot restrictions for 2026 election (15 Sep 2026)",
     "u": "https://www.votebeat.org/national/2026/09/15/trump-mail-voting-executive-order-supreme-court-decision-2026-election/",
     "source_id": "USP-SRC-029",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"votebeat.org\" not in the classification map. Left UNKNOWN rather than guessed.",
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"votebeat.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim.",
     "merged_duplicates": 1,
     "merge_note": "Same URL cited 2 times on this theater. Merged to one entry: a single page is one source for independence purposes and cannot corroborate itself. Every other title is preserved in also_cited_as; nothing was discarded."
    },
@@ -21079,9 +21192,12 @@
     "t": "Oil & Gas Journal · IEA cuts 2027 oil supply forecast as disruptions intensify (Dec 2026)",
     "u": "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
     "source_id": "GLO-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ogj.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ogj.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Euronews · Global oil demand to stay well below 2025 levels in 2027, IEA says (11 Dec 2026) — fragment only",
@@ -21120,9 +21236,12 @@
     "t": "Central Banking · Fed delivers 25bp hike at final meeting of 2026 (9 Dec 2026; lede only)",
     "u": "https://www.centralbanking.com/node/7978186",
     "source_id": "GLO-SRC-011",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"centralbanking.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"centralbanking.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Nation Thailand (Reuters) · Brent falls below US$90 a barrel on Dec 7 as surplus looms (8 Dec 2026)",
@@ -21925,9 +22044,12 @@
     "t": "Reuters (Colleen Howe) via BOE Report · Oil rises from two-month low as Hormuz shipping attacks offset Iran truce hopes — Brent $92.20 (11 Nov 2026, 01:19 GMT)",
     "u": "https://boereport.com/2026/11/10/oil-rises-from-two-month-low-as-hormuz-shipping-attacks-offset-iran-truce-hopes/",
     "source_id": "CHO-SRC-011",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"boereport.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"boereport.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Iran denies talks with US, says Hormuz will stay shut until demands are met — Rezaei, Rubio, Araghchi (11 Nov 2026)",
@@ -24626,9 +24748,12 @@
     "t": "Portafolio · Por un vicio de trámite se hunde el Presupuesto General de 2027 (21 Oct 2026)",
     "u": "https://www.portafolio.co/economia/gobierno/por-un-vicio-de-tramite-se-hunde-el-presupuesto-general-de-2027-recien-aprobado-por-el-congreso-504829",
     "source_id": "COL-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"portafolio.co\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"portafolio.co\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "GBM (Reuters) · Gobierno de Colombia fijará por decreto presupuesto de 2027 tras hundirse en el Congreso (21 Oct 2026)",
@@ -24642,9 +24767,12 @@
     "t": "El Colombiano · La billonada que se embolató del presupuesto 2027 por el vicio de trámite (21 Oct 2026)",
     "u": "https://www.elcolombiano.com/negocios/ajustes-presupuesto-2027-congreso-colombia-EE42572868",
     "source_id": "COL-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"elcolombiano.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"elcolombiano.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Colpensiones (normativa) · Decreto 1599 de 2026 — presupuesto 2027",
@@ -24661,9 +24789,12 @@
     "t": "Vanguardia · Gobierno suma 11 bombardeos: operación “Ninfa” dejó cinco muertos de las disidencias en el Meta (21 Nov 2026)",
     "u": "https://www.vanguardia.com/colombia/2026/11/21/bombardeo-numero-11-de-de-la-espriella-fue-contra-disidencias-de-ivan-mordisco/",
     "source_id": "COL-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"vanguardia.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"vanguardia.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "CNN en Español · Una serie de atentados reaviva el fantasma de la violencia sin resolver en Colombia (25 Nov 2026) — headline only; page not retrieved",
@@ -24680,17 +24811,23 @@
     "t": "The City Paper Bogotá · Colombia’s seventh airstrike opens new front in fight against FARC near Venezuelan border (10 Nov 2026)",
     "u": "https://thecitypaperbogota.com/news/colombias-seventh-airstrike-opens-new-front-in-fight-against-farc-near-venezuelan-border/",
     "source_id": "COL-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"thecitypaperbogota.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"thecitypaperbogota.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Colombia Reports (Joshua Collins) · De la Espriella failed to make Colombia secure in 90 days (11 Nov 2026) — analysis; data cited from Ombudsman and police via Caracol",
     "u": "https://colombiareports.com/de-la-espriella-failed-to-make-colombia-secure-in-90-days/",
     "source_id": "COL-SRC-008",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"colombiareports.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"colombiareports.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Demócrata · Four soldiers die and two are injured in a drone attack in northern Colombia (12 Nov 2026)",
@@ -25582,17 +25719,23 @@
     "t": "Crónica · Sheinbaum rechaza operaciones de EU (9 Dec 2026)",
     "u": "https://www.cronica.com.mx/nacional/2026/12/09/ellos-quisieran-operar-en-mexico-pero-no-se-puede-sheinbaum-rechaza-operaciones-de-eu/",
     "source_id": "MEX-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"cronica.com.mx\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"cronica.com.mx\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Por Esto · “No es cierto”: Sheinbaum responde a Marco Rubio (10 Dec 2026)",
     "u": "https://www.poresto.com/mexico/2026/12/10/es-cierto-sheinbaum-responde-marco-rubio-rechaza-carteles-controlen-territorios-mexico.html",
     "source_id": "MEX-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"poresto.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"poresto.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "teleSUR · Sheinbaum desmiente a EE.UU. (10 Dec 2026)",
@@ -25744,11 +25887,14 @@
     "t": "InSight Crime · Mexico organised crime",
     "u": "https://insightcrime.org/mexico-organized-crime-news/",
     "source_id": "MEX-SRC-018",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
+    "source_type": "ACADEMIC",
+    "source_interest": [
+     "institutional",
+     "ideological"
+    ],
+    "source_type_basis": "Classified from publishing domain \"insightcrime.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim.",
     "attached_to_claims": [],
     "migration_note": "V60 attaches sources to theaters, not to individual claims. Classification and interest require manual assignment.",
-    "source_type_basis": "Domain \"insightcrime.org\" not in the classification map. Left UNKNOWN rather than guessed.",
     "attribution_check": "MATCHES_THEATER"
    },
    {
@@ -26353,9 +26499,12 @@
     "t": "BNN Bloomberg (AP) · Díaz-Canel questions US measures over new restrictions on Cuban private firms (2 Oct 2026)",
     "u": "https://www.bnnbloomberg.ca/business/international/2026/10/02/diaz-canel-questions-us-measures-over-new-restrictions-on-cuban-private-firms/",
     "source_id": "CUB-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"bnnbloomberg.ca\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"bnnbloomberg.ca\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Cuba works to restore power after another major nationwide blackout (19 Sep 2026)",
@@ -26391,9 +26540,12 @@
     "t": "CiberCuba (Miami-based, editorially opposed to the Cuban government) · Blackouts cause new disruptions to telecommunications in several municipalities of Havana (20 Oct 2026)",
     "u": "https://en.cibercuba.com/noticias/2026-10-20-u1-e135253-s27061-nid343305-apagones-provocan-nuevas-afectaciones",
     "source_id": "CUB-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"en.cibercuba.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"en.cibercuba.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Rio Times · Cuba economy crisis deepens after fourth 2026 blackout",
@@ -27196,9 +27348,12 @@
     "t": "UCA News · Calls grow for release of Myanmar rebel leader held in Thailand (9 Dec 2026)",
     "u": "https://www.ucanews.com/news/calls-grow-for-release-of-myanmar-rebel-leader-held-in-thailand/116620",
     "source_id": "MYA-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ucanews.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ucanews.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Saudi Gazette · Thailand in diplomatic tug-of-war after detaining Arakan Army commander (9 Dec 2026)",
@@ -27215,17 +27370,23 @@
     "t": "AP via ADN · Rescuers dig for bodies after mining explosives blast in Myanmar kills at least 43 (1 Jun 2026)",
     "u": "https://www.adn.com/nation-world/2026/06/01/rescuers-dig-for-bodies-after-a-massive-mining-explosives-blast-in-myanmar-kills-at-least-43/",
     "source_id": "MYA-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"adn.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"adn.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "DVB · Over 1,000 now homeless following explosion in Namkham (6 Aug 2026)",
     "u": "https://english.dvb.no/?p=118905",
     "source_id": "MYA-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"english.dvb.no\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"english.dvb.no\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Reuters via Dawn · Myanmar cuts ex-leader Aung San Suu Kyi’s sentence, frees former president (17 Apr 2026)",
@@ -28406,9 +28567,12 @@
     "t": "USNI News · China Coast Guard rams Philippine fisheries vessel in South China Sea (18 Sep 2026)",
     "u": "https://news.usni.org/2026/09/18/video-china-coast-guard-rams-philippine-fisheries-vessel-in-south-china-sea",
     "source_id": "SOUT-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"news.usni.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"news.usni.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Khaleej Times · Philippines says Chinese ship rammed government vessel (18 Sep 2026)",
@@ -31794,17 +31958,23 @@
     "t": "Tengrinews · Referendum on new Constitution: voting results announced (Mar 2026)",
     "u": "https://en.tengrinews.kz/politics_sub/Referendum-on-new-Constitution-voting-results-announced-271205",
     "source_id": "KAZ-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"en.tengrinews.kz\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"en.tengrinews.kz\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "CEVRO · Kazakhstan adopts new constitution after March 2026 referendum (2026)",
     "u": "https://www.cevro.cz/en/caps/kazakhstan-adopts-new-constitution-after-march-2026-referendum",
     "source_id": "KAZ-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"cevro.cz\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "ACADEMIC",
+    "source_interest": [
+     "institutional",
+     "ideological"
+    ],
+    "source_type_basis": "Classified from publishing domain \"cevro.cz\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Ahram Online · Kazakhstan votes in first Kurultai elections under new constitution (23 Aug 2026)",
@@ -31829,9 +31999,12 @@
     "t": "Daryo · Kazakhstan approves new constitution with single seven-year presidential term (18 Mar 2026) — headline only",
     "u": "https://daryo.uz/en/2026/03/18/kazakhstan-approves-new-constitution-with-single-seven-year-presidential-term-next-election-in-2029/",
     "source_id": "KAZ-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"daryo.uz\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"daryo.uz\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "OC Media · Friday 25 September 2026 briefing",
@@ -32661,9 +32834,12 @@
     "t": "European Western Balkans · The 2026 election in BiH: between opportunity for change and continued fragmentation, 13 May 2026",
     "u": "https://europeanwesternbalkans.com/2026/05/13/the-2026-election-in-bih-between-opportunity-for-change-and-continued-fragmentation/",
     "source_id": "BAL-SRC-013",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"europeanwesternbalkans.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"europeanwesternbalkans.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Atlantic Council · 2026 will be a big year in the Western Balkans. Here's what to watch.",
@@ -33477,9 +33653,12 @@
     "t": "EVN Report · Armenia Votes 2026 live updates",
     "u": "https://evnreport.com/elections/armenia-votes-2026-live-updates/",
     "source_id": "CAU-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"evnreport.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"evnreport.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "OC Media · Friday 25 September 2026 briefing",
@@ -34291,9 +34470,12 @@
     "t": "Benin Web TV · Ethiopia: Abiy Ahmed to become president in April 2027 (Dec 2026, date unread)",
     "u": "https://beninwebtv.bj/en/ethiopia-abiy-ahmed-to-become-president-in-april-2027/",
     "source_id": "ETH-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"beninwebtv.bj\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"beninwebtv.bj\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Ethiopian armed groups forge alliance against government (21 Sep 2026)",
@@ -34310,9 +34492,12 @@
     "t": "Reuters via Polity · Seven Ethiopian armed groups announce anti-government alliance (21 Sep 2026)",
     "u": "https://polity.org.za/article/seven-ethiopian-armed-groups-announce-anti-government-alliance-2026-09-21",
     "source_id": "ETH-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"polity.org.za\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"polity.org.za\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Euronews · Former enemies form alliance to overthrow Ethiopia’s Abiy Ahmed (21 Sep 2026)",
@@ -34351,9 +34536,12 @@
     "t": "AP via Bastille Post · Ethiopia scraps the prime minister’s post (5 Dec 2026)",
     "u": "https://www.bastillepost.com/global/article/6425995-ethiopia-scraps-the-prime-ministers-post-3-things-to-know-as-abiy-moves-to-the-presidency",
     "source_id": "ETH-SRC-009",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"bastillepost.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"bastillepost.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The Conversation via Modern Ghana · Ethiopia’s new constitution puts Abiy Ahmed in the presidency (Dec 2026, date unread)",
@@ -34378,9 +34566,12 @@
     "t": "WSB-TV (AP) · Ethiopia’s ruling party retains majority after June 1 election (21 Jun 2026)",
     "u": "https://www.wsbtv.com/news/world/ethiopias-ruling/PID45Q7NCA5E3G7PA3FLKUQO4Q/",
     "source_id": "ETH-SRC-012",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"wsbtv.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"wsbtv.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Critical Threats · Ethiopia War Security Review, December 1, 2026",
@@ -35510,9 +35701,12 @@
     "t": "Ecofin Agency · Mozambique LNG: The Long Road Back for a Project Too Big to Walk Away From",
     "u": "https://www.ecofinagency.com/news/0202-52475-mozambique-lng-the-long-road-back-for-a-project-too-big-to-walk-away-from",
     "source_id": "MOZ-SRC-011",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ecofinagency.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ecofinagency.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Rio Times · Africa Intelligence Brief, Friday 25 September 2026",
@@ -36230,9 +36424,12 @@
     "t": "Outlook · J&K terror timeline: the key attacks that have shaken Kashmir (Aug 2026, date unread)",
     "u": "https://www.outlookindia.com/national/jk-terror-timeline-the-key-attacks-that-have-shaken-kashmir-in-recent-weeks",
     "source_id": "KAS-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"outlookindia.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"outlookindia.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "LatestLY (ANI) · Omar Abdullah condemns terror attack on non-locals in Kulgam (1 Aug 2026)",
@@ -36352,9 +36549,12 @@
     "t": "Pakistan Today · Dar warns IWT water rights violations to carry serious regional peace and security implications, 6 October 2026",
     "u": "https://pakistantoday.com.pk/2026/10/06/dar-warns-iwt-water-rights-violations-to-carry-serious-regional-peace-security-implications",
     "source_id": "KAS-SRC-014",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"pakistantoday.com.pk\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"pakistantoday.com.pk\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "CNBC · Indus water treaty becomes latest India-Pakistan flashpoint, 22 June 2026",
@@ -37739,9 +37939,12 @@
     "t": "FIJ · Terrorists Kill 2 Military Men, Chinese National in Reoccurring Attacks on Federal Highway Construction Site (8 Oct 2026)",
     "u": "https://fij.ng/article/terrorists-kill-2-military-men-chinese-national-in-reoccurring-attacks-on-federal-highway-construction-site/",
     "source_id": "LAK-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fij.ng\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fij.ng\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Premium Times / NAN · Lakurawa terrorists kill two security officers, foreign worker in Kebbi — Police (8 Oct 2026)",
@@ -38687,9 +38890,12 @@
     "t": "Le360 Afrique · Biya convoque des législatives et municipales le 7 février (10 Nov 2026) — lede only",
     "u": "https://afrique.le360.ma/politique/cameroun-le-president-paul-biya-convoque-des-legislatives-et-municipales-le-7-fevrier_TVIEQDA6FBFIPCTJHRB23222WQ/",
     "source_id": "CAM-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"afrique.le360.ma\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"afrique.le360.ma\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Cameroon Tribune · Legislative, municipal polls: high-stake elections (10 Nov 2026)",
@@ -38697,7 +38903,7 @@
     "source_id": "CAM-SRC-006",
     "source_type": "UNKNOWN",
     "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"cameroon-tribune.cm\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type_basis": "Domain \"cameroon-tribune.cm\" is a state-owned or state-run outlet. The taxonomy has no state-media type, so it is left UNKNOWN for an analyst rather than classed as journalism."
    },
    {
     "t": "IDEA Democracy Tracker · Cameroon, March 2026 — parliament extends its mandate to 20 December",
@@ -38746,9 +38952,12 @@
     "t": "StopBlaBlaCam · Cameroon’s CPDM prepares for 2027 legislative and municipal elections despite delay talk (30 Sep 2026)",
     "u": "https://www.stopblablacam.com/politics/3009-16843-cameroon-s-cpdm-prepares-for-2027-legislative-and-municipal-elections-despite-delay-talk",
     "source_id": "CAM-SRC-011",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"stopblablacam.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "NGO",
+    "source_interest": [
+     "ideological",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"stopblablacam.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Africanews · Cameroon delays parliamentary elections, lawmakers to stay until end 2026 (20 Mar 2026)",
@@ -38765,9 +38974,12 @@
     "t": "StopBlaBlaCam · Cameroon adds 252,830 voters to the electoral roll ahead of legislative and municipal elections",
     "u": "https://www.stopblablacam.com/society/0209-16753-cameroon-adds-252-830-voters-to-electoral-roll-ahead-of-legislative-and-municipal-elections",
     "source_id": "CAM-SRC-013",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"stopblablacam.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "NGO",
+    "source_interest": [
+     "ideological",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"stopblablacam.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Crisis Group · Cameroon country page and CrisisWatch, September 2026",
@@ -39690,25 +39902,34 @@
     "t": "WardheerNews · Somalis cannot wait for Arusha: only they can build their judiciary (4 Dec 2026) — commentary",
     "u": "https://wardheernews.com/somalis-cannot-wait-for-arusha-only-they-can-build-their-judiciary/",
     "source_id": "SOM-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"wardheernews.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"wardheernews.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Eastleigh Voice · Ousted Somalia Chief Justice urges Parliament to implement Supreme Court ruling (c. 23 Nov 2026)",
     "u": "https://eastleighvoice.co.ke/somalia/426949/ousted-somalia-chief-justice-urges-parliament-to-implement-supreme-court-ruling",
     "source_id": "SOM-SRC-008",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"eastleighvoice.co.ke\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"eastleighvoice.co.ke\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The Somali Digest · Hassan Sheikh breaks ground on a navy headquarters and a larger Barbaros base (c. 22 Nov 2026) — search excerpt only",
     "u": "https://thesomalidigest.com/barbaros-turkish-navy-base-mogadishu/",
     "source_id": "SOM-SRC-009",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"thesomalidigest.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"thesomalidigest.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Kaab TV · Somalia’s political deadlock puts dialogue efforts to the test (27 Nov 2026)",
@@ -39758,9 +39979,12 @@
     "t": "Horseed Media · UN Security Council extends Somalia maritime interdiction and Al-Shabaab sanctions measures through 2027 (Dec 2026) — headline only",
     "u": "https://horseedmedia.net/un-security-council-extends-somalia-maritime-interdiction-and-al-shabaab-sanctions-measures-through-2027/428211/",
     "source_id": "SOM-SRC-014",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"horseedmedia.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"horseedmedia.net\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Garowe Online · Somalia: Supreme Court rules president, parliament terms expired, orders elections within 90 days (5 Nov 2026)",
@@ -39892,9 +40116,12 @@
     "t": "Mereja · Somalia’s opposition Future Council divided over president’s invitation to November election talks (Nov 2026) — headline only",
     "u": "https://mereja.com/index/838396",
     "source_id": "SOM-SRC-027",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"mereja.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"mereja.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Security Council Report · Monthly Forecast, November 2026 (PDF) — MINUSCA, Yemen 2140, UNISFA, Somalia 2713, AUSSOM; Latvia presiding",
@@ -39987,9 +40214,12 @@
     "t": "Arab News · Somalia schedules presidential elections for next year",
     "u": "https://www.arabnews.pk/world/somalia-schedules-presidential-elections-for-next-year-3004234",
     "source_id": "SOM-SRC-036",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"arabnews.pk\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"arabnews.pk\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "International Crisis Group · Electoral showdown in Somalia (Briefing 208, 24 Sep 2025) — pre-dates the calendar",
@@ -41203,9 +41433,12 @@
     "t": "Corbeau News Centrafrique · Tensions maximales : le Tchad prépare une attaque contre… (21 Oct 2026) — partisan CAR outlet; claims unverified",
     "u": "https://corbeaunews-centrafrique.org/tensions-centrafrique-tchad-attaque/",
     "source_id": "CHA-SRC-010",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"corbeaunews-centrafrique.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"corbeaunews-centrafrique.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Arab News (AFP) · Leaders of France and Chad to meet as ties are rebuilt (13 Oct 2026)",
@@ -43355,9 +43588,12 @@
     "t": "UK Mission to the UN (Dame Sarah MacIntosh) · Explanation of vote on UNSMIL mandate renewal — resolution 2835, 12 months (30 Oct 2026)",
     "u": "https://www.gov.uk/government/speeches/this-mandate-will-strengthen-unsmils-ability-to-advance-a-libyan-led-and-libyan-owned-political-process-uk-statement-at-the-un-security-council",
     "source_id": "LIBY-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"gov.uk\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "GOVERNMENT",
+    "source_interest": [
+     "political",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"gov.uk\" by suffix rule \"(^|\\.)(gov|go|gouv|gob)\\.[a-z]{2}$\" (source_map: suffix). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Security Council Report / What’s In Blue · Security Council Programme of Work for October 2026 — mandate expiries listed without vote dates (1 Oct 2026)",
@@ -44378,9 +44614,12 @@
     "t": "Reuters via Internazionale · Syrian president names former commander of Kurdish-led force as adviser (28 Aug 2026)",
     "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/08/28/syrian-president-names-former-commander-of-kurdish-led-force-as-adviser",
     "source_id": "SYR-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"internazionale.it\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"internazionale.it\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Syria’s president appoints ex-commander of Kurdish-led SDF as advisor (27 Aug 2026)",
@@ -45478,17 +45717,23 @@
     "t": "AP via NY1 · Russia’s top independent newspaper shuts down, blaming pressure from authorities (30 Oct 2026)",
     "u": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/30/russias-top-independent-newspaper-shuts-down-blaming-pressure-from-authorities",
     "source_id": "RUS-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ny1.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ny1.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "AFP via Cambodianess · Independent Russian newspaper Novaya Gazeta shuts under Kremlin pressure (30 Oct 2026)",
     "u": "https://cambodianess.com/index.php/article/independent-russian-newspaper-novaya-gazeta-shuts-under-kremlin-pressure",
     "source_id": "RUS-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"cambodianess.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"cambodianess.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "EUalive · “They killed us”: Russia’s Novaya Gazeta shuts down under Kremlin pressure (30 Oct 2026)",
@@ -45579,9 +45824,12 @@
     "t": "Internazionale (Reuters) · Putin approves Russian government reshuffle after parliamentary election (19 Oct 2026)",
     "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/19/putin-set-to-reshuffle-russia-s-government",
     "source_id": "RUS-SRC-011",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"internazionale.it\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"internazionale.it\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Meduza · Russian lawmakers approve four new deputy prime ministers (21 Oct 2026)",
@@ -45666,7 +45914,7 @@
     "source_id": "RUS-SRC-019",
     "source_type": "UNKNOWN",
     "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"united24media.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type_basis": "Domain \"united24media.com\" is a state-owned or state-run outlet. The taxonomy has no state-media type, so it is left UNKNOWN for an analyst rather than classed as journalism."
    },
    {
     "t": "Meduza · United Russia secures constitutional majority with 355 seats, record 59% turnout (21 Sep 2026, preliminary)",
@@ -45716,9 +45964,12 @@
     "t": "The Spokesman-Review / Washington Post · Russia's spending plans show Putin preparing for years of war, 2 October 2026",
     "u": "https://www.spokesman.com/stories/2026/oct/02/russias-spending-plans-show-putin-preparing-for-ye/",
     "source_id": "RUS-SRC-024",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"spokesman.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"spokesman.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "SIPRI · A Budget for a Fifth Year of War: Military Spending in Russia's Budget for 2026",
@@ -46662,15 +46913,18 @@
     "source_id": "NAT-SRC-001",
     "source_type": "UNKNOWN",
     "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"united24media.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type_basis": "Domain \"united24media.com\" is a state-owned or state-run outlet. The taxonomy has no state-media type, so it is left UNKNOWN for an analyst rather than classed as journalism."
    },
    {
     "t": "Mediafax · NATO to increase its military presence in Romania: drone detection radars and specialized teams (3 Dec 2026)",
     "u": "https://www.mediafax.ro/english/nato-to-increase-its-military-presence-in-romania-foreign-affairs-minister-announces-drone-detection-radars-and-specialized-teams-23853801/amp",
     "source_id": "NAT-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"mediafax.ro\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"mediafax.ro\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Agerpres · Defence Minister Oprea to raise Black Sea security situation at Brussels meeting (16 Nov 2026)",
@@ -46678,7 +46932,7 @@
     "source_id": "NAT-SRC-003",
     "source_type": "UNKNOWN",
     "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"agerpres.ro\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type_basis": "Domain \"agerpres.ro\" is a state-owned or state-run outlet. The taxonomy has no state-media type, so it is left UNKNOWN for an analyst rather than classed as journalism."
    },
    {
     "t": "Al Jazeera · Five key takeaways from the NATO summit in Ankara (8 Jul 2026)",
@@ -46738,9 +46992,12 @@
     "t": "AeroTime · NATO fighter jets miss drone as air-threat alerts sweep Baltic states (11 Nov 2026)",
     "u": "https://www.aerotime.aero/articles/nato-fighter-misses-drone-baltic-air-alerts",
     "source_id": "NAT-SRC-009",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"aerotime.aero\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"aerotime.aero\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Defence Matters · NATO fighters fail to intercept drone as Baltic air defence faces cross-border test (12 Nov 2026)",
@@ -47670,9 +47927,12 @@
     "t": "gov.md · Eugeniu Osmochescu appointed acting Prime Minister (8 Jul 2026)",
     "u": "https://www.gov.md/en/comunicate-de-presa/eugeniu-osmochescu-appointed-acting-prime-minister-moldova",
     "source_id": "MOL-SRC-002",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"gov.md\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "GOVERNMENT",
+    "source_interest": [
+     "political",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"gov.md\" by suffix rule \"(^|\\.)(gov|go|gouv|gob)\\.[a-z]{2}$\" (source_map: suffix). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Moldova chooses new prime minister as it pushes for EU membership (21 Jul 2026)",
@@ -48510,9 +48770,12 @@
     "t": "Euroradio · US lifts sanctions against Belaruskali director Andrei Rybakou (Oct 2026)",
     "u": "https://euroradio.fm/en/us-lifts-sanctions-against-belaruskali-director-andrei-rybakou",
     "source_id": "BEL-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"euroradio.fm\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"euroradio.fm\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Global Agriculture · First Belarusian Potash Cargo Nears US Port Amid Sanctions Thaw (Oct 2026)",
@@ -49386,9 +49649,12 @@
     "t": "Caucasian Knot · Participants of pro-European actions in Tbilisi congratulated Vakho Sanaya on his release (18 Nov 2026)",
     "u": "https://www.eng.kavkaz-uzel.eu/articles/80342",
     "source_id": "GEOR-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"eng.kavkaz-uzel.eu\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"eng.kavkaz-uzel.eu\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "OC Media · Friday 25 September 2026 briefing",
@@ -50240,9 +50506,12 @@
     "t": "Türkiye Today · Türkiye’s security council vows to continue “Terror-Free Türkiye” process (26 Nov 2026)",
     "u": "https://www.turkiyetoday.com/nation/turkiyes-security-council-vows-to-continue-terror-free-turkiye-process-3233288",
     "source_id": "TUR-SRC-008",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"turkiyetoday.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"turkiyetoday.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Turkish Minute · Turkey gives no confirmation Kurdish militants have laid down arms (27 Nov 2026)",
@@ -51512,9 +51781,12 @@
     "t": "Tico Times · Grynspan wins 11 of 15 votes in tenth UN straw poll (1 Dec 2026) — headline only",
     "u": "https://ticotimes.net/2026/12/01/rebeca-grynspan-tenth-un-secretary-general-straw-poll",
     "source_id": "UAE-SRC-012",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ticotimes.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ticotimes.net\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Security Council Report · Tenth Security Council straw poll on UN Secretary-General candidates (25 Nov 2026)",
@@ -51549,9 +51821,12 @@
     "t": "PassBlue · UAE Candidate Is Likely to Be Asked About Her Nation’s Controversies Abroad (21 Oct 2026)",
     "u": "https://passblue.com/2026/10/21/uae-candidate-is-likely-to-be-asked-about-the-nations-controversies-abroad/",
     "source_id": "UAE-SRC-016",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"passblue.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"passblue.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The National · UAE urges UN Security Council to expand Sudan arms embargo nationwide (12 Sep 2026)",
@@ -51598,9 +51873,12 @@
     "t": "Manara Magazine · Agile Power: The UAE's External Policy in an Era of Fragmentation, May 2026",
     "u": "https://manaramagazine.org/2026/05/uaes-external-policy-era-fragmentation/",
     "source_id": "UAE-SRC-021",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"manaramagazine.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"manaramagazine.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "ECFR · Little Venice, little Sparta: The UAE's statecraft meets the war on Iran",
@@ -52593,9 +52871,12 @@
     "t": "964media · Iraq water reserves reporting, September 2026",
     "u": "https://en.964media.com/52618/",
     "source_id": "IRAQ-SRC-018",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"en.964media.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"en.964media.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "GlobalSecurity.org · Iran War 2026, Day 215 Update (30 Sep 2026)",
@@ -56143,17 +56424,23 @@
     "t": "Debunk Media Initiative (Masai Joel) · FALSE: Old 2018 Video Misrepresented as Bobi Wine’s 2026 Return (8 May 2026)",
     "u": "https://debunkinitiative.org/false-old-2018-video-misrepresented-as-bobi-wines-2026-return/",
     "source_id": "UGA-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"debunkinitiative.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "NGO",
+    "source_interest": [
+     "ideological",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"debunkinitiative.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Debunk Media Initiative · Misleading: Bobi Wine Did Not Say He Would Not Return to Uganda Until Museveni Steps Down (18 Aug 2026)",
     "u": "https://debunkinitiative.org/misleading-bobi-wine-did-not-say-he-would-not-return-to-uganda-until-museveni-steps-down/",
     "source_id": "UGA-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"debunkinitiative.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "NGO",
+    "source_interest": [
+     "ideological",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"debunkinitiative.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "France 24 · \"I intend to go back to my country\": Exiled Ugandan opposition leader Bobi Wine (24 Mar 2026)",
@@ -56989,9 +57276,12 @@
     "t": "FEWS NET · Burundi Food Security Outlook Update, April 2026",
     "u": "https://fews.net/east-africa/burundi/food-security-outlook-update/april-2026",
     "source_id": "BURU-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"fews.net\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "GOVERNMENT",
+    "source_interest": [
+     "political",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"fews.net\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "The Africa Report · Evariste Ndayishimiye: 'Rwanda has malicious intentions towards Burundi'",
@@ -58760,9 +59050,12 @@
     "t": "Gulf Times · South Sudan postpones general election to February 2027 (14 Nov 2026)",
     "u": "https://www.gulf-times.com/article/738173/international/africa/south-sudan-postpones-general-election-to-february-2027",
     "source_id": "SOUTH-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"gulf-times.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"gulf-times.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "CGTN · South Sudan pushes general elections to February 2027 (15 Nov 2026)",
@@ -59752,9 +60045,12 @@
     "t": "AP via ABC7 · Pentagon says China recently tested a space weapon (2 Dec 2026)",
     "u": "https://abc7chicago.com/story/pentagon-says-china-recently-tested-space-weapon/20110543/",
     "source_id": "CHI-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"abc7chicago.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"abc7chicago.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "MiGFlug · Pentagon confirms China tested a weapon in orbit (2 Dec 2026)",
@@ -59861,9 +60157,12 @@
     "t": "Local12 / Sinclair photo gallery · Trump, Xi, Putin sit down for historic three-way talks at APEC (19 Nov 2026) — captions only",
     "u": "https://local12.com/news/nation-world/photos-trump-xi-putin-sit-down-historic-3-way-talks-trilateral-meeting-nuclear-china-russia-united-states-apec-summit-world-leaders-economy-russia-ukraine-iran-war",
     "source_id": "CHI-SRC-012",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"local12.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"local12.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "SCMP · Power plays, verbal displays: Xi, Trump, Putin talk at historic APEC summit explained (Nov 2026) — intro only",
@@ -60879,9 +61178,12 @@
     "t": "AP via ADN · Israel’s parliament approves death penalty by hanging for Palestinians convicted of deadly attacks (30 Mar 2026)",
     "u": "https://www.adn.com/nation-world/2026/03/30/israels-parliament-approves-death-penalty-by-hanging-for-palestinians-convicted-of-deadly-attacks/",
     "source_id": "ISR-SRC-005",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"adn.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"adn.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "RTÉ · Israel passes death penalty law for Palestinians convicted of lethal attacks (30 Mar 2026)",
@@ -60961,9 +61263,12 @@
     "t": "Latin Times · Eisenkot minority government, 58–50 (Dec 2026)",
     "u": "https://www.latintimes.com/gadi-eisenkot-israel-prime-minister-minority-government-602602",
     "source_id": "ISR-SRC-013",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"latintimes.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"latintimes.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Dubai Standard (citing JPost) · Eisenkot takes oath (Dec 2026)",
@@ -60977,9 +61282,12 @@
     "t": "JNS · Eisenkot unveils eight-member Security Cabinet (10 Dec 2026) — lede only",
     "u": "https://www.jns.org/news/israel-news/eisenkot-unveils-eight-member-security-cabinet-ahead-of-swearing-in",
     "source_id": "ISR-SRC-015",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"jns.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"jns.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu (10 Dec 2026)",
@@ -60996,9 +61304,12 @@
     "t": "Israel Today · Knesset confirms new government: Gadi Eisenkot replaces Netanyahu (11 Dec 2026)",
     "u": "https://www.israeltoday.co.il/read/knesset-confirms-new-government-gadi-eisenkot-replaces-netanyahu",
     "source_id": "ISR-SRC-017",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"israeltoday.co.il\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"israeltoday.co.il\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Haaretz · Live: Eisenkot becomes Israel’s 15th prime minister after Knesset vote ousts Netanyahu (10 Dec 2026; summary lines only)",
@@ -61180,9 +61491,12 @@
     "t": "Israel Policy Forum · Eisenkot’s path(s) to a government (1 Dec 2026)",
     "u": "https://israelpolicyforum.org/2026/12/01/eisenkots-paths-to-a-government/",
     "source_id": "ISR-SRC-034",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"israelpolicyforum.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "NGO",
+    "source_interest": [
+     "ideological",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"israelpolicyforum.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Al Jazeera · Bennett’s party dumps him: What it means for Eisenkot, Israel govt talks (3 Dec 2026)",
@@ -61229,9 +61543,12 @@
     "t": "Spectrum News (AP) · Israeli opposition leader on verge of forming new government without Netanyahu (2 Dec 2026)",
     "u": "https://spectrumlocalnews.com/us/snplus/international/2026/12/02/israeli-opposition-leader-gadi-eisenkot-verge-new-government",
     "source_id": "ISR-SRC-039",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"spectrumlocalnews.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"spectrumlocalnews.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "JTA · How long could an Eisenkot minority government last, and what could bring it down? (3 Dec 2026)",
@@ -62704,9 +63021,12 @@
     "t": "Asianet (ANI) · Opposition criticises short duration of Winter Session 2026 (5 Dec 2026)",
     "u": "https://newsable.asianetnews.com/india/opposition-criticizes-short-duration-of-upcoming-winter-session-2026-articleshow-pqvgrhr",
     "source_id": "IND-SRC-001",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"newsable.asianetnews.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"newsable.asianetnews.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Siasat · All three delimitation bills passed in Rajya Sabha, LS to grow to 850 (3 Dec 2026)",
@@ -62734,9 +63054,12 @@
     "t": "Moneylife · Lok Sabha passes delimitation bills with 363 votes (2 Dec 2026)",
     "u": "https://www.moneylife.in/article/lok-sabha-passes-delimitation-bills-with-363-votes/82330.html",
     "source_id": "IND-SRC-004",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"moneylife.in\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"moneylife.in\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "SCC Online · Lok Sabha passes Delimitation (Second) Bill, 2026 (Dec 2026)",
@@ -62750,9 +63073,12 @@
     "t": "India Legal · Lok Sabha passes delimitation bill with 363 votes (Dec 2026)",
     "u": "https://indialegallive.com/constitutional-law-news/courts-news/lok-sabha-passes-delimitation-bill-with-363-votes-proposed-expansion-to-850-seats-womens-quota-at-centre-of-debate/",
     "source_id": "IND-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"indialegallive.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"indialegallive.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Khaleej Times · India’s Lok Sabha passes Delimitation, Women’s Reservation bills (Dec 2026)",
@@ -62769,9 +63095,12 @@
     "t": "Open · Lok Sabha passes Delimitation Bill: seven things to know (Dec 2026)",
     "u": "https://openthemagazine.com/politics/quick-take-lok-sabha-passes-delimitation-bill-seven-things-to-know-about-the-seat-overhaul",
     "source_id": "IND-SRC-008",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"openthemagazine.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"openthemagazine.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "PRS · The Delimitation Bill, 2026 (bill track)",
@@ -62788,9 +63117,12 @@
     "t": "Business Today · Opposition plans fresh motion to remove CEC Gyanesh Kumar (19 Apr 2026)",
     "u": "https://www.businesstoday.in/india/story/opposition-plans-fresh-motion-to-remove-cec-gyanesh-kumar-526369-2026-04-19",
     "source_id": "IND-SRC-010",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"businesstoday.in\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"businesstoday.in\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Deccan Herald · Winter Session from December 21 to 30 after 137-day Monsoon Session (4 Dec 2026)",
@@ -62818,9 +63150,12 @@
     "t": "The Quint · Parliament Winter Session scheduled for 21–30 December 2026",
     "u": "https://www.thequint.com/news/breaking-news/parliament-winter-session-dates-duration-christmas-holiday-considered",
     "source_id": "IND-SRC-013",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"thequint.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"thequint.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Siasat · Opposition bid to remove chief poll commissioner rejected (6 Apr 2026)",
@@ -62837,9 +63172,12 @@
     "t": "The Quint · Speaker, Chairman reject opposition motion to remove CEC (6 Apr 2026)",
     "u": "https://www.thequint.com/amp/story/news/breaking-news/rajya-sabha-chairman-rejects-opposition-motion-cec",
     "source_id": "IND-SRC-015",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"thequint.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"thequint.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Prothom Alo · India opposition parties hold mock impeachment of poll chief (31 Oct 2026)",
@@ -67432,9 +67770,12 @@
     "t": "Atalayar · PAM wins Morocco's legislative elections with 97 seats as abstention climbs to 62% (24 Sep 2026)",
     "u": "https://www.atalayar.com/en/articulo/politics/pam-wins-moroccos-legislative-elections-with-97-seats-voter-abstention-climbs-to-62/20260924101429229488.html",
     "source_id": "MOR-SRC-021",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"atalayar.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"atalayar.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "AP News · Belarus releases 250 political prisoners in a deal with the US to lift some sanctions (19 Mar 2026)",
@@ -70434,11 +70775,14 @@
     "t": "Responsible Statecraft · Oman is cozying up to China as US throws Mideast into disarray (2026)",
     "u": "https://responsiblestatecraft.org/china-oman/",
     "source_id": "OMA-SRC-014",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
+    "source_type": "ACADEMIC",
+    "source_interest": [
+     "institutional",
+     "ideological"
+    ],
+    "source_type_basis": "Classified from publishing domain \"responsiblestatecraft.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim.",
     "attached_to_claims": [],
     "migration_note": "V60 attaches sources to theaters, not to individual claims. Classification and interest require manual assignment.",
-    "source_type_basis": "Domain \"responsiblestatecraft.org\" not in the classification map. Left UNKNOWN rather than guessed.",
     "attribution_check": "MATCHES_THEATER"
    },
    {
@@ -71814,9 +72158,12 @@
     "t": "Guineenews · Cour suprême: résultats définitifs des législatives du 31 mai (20 Jun 2026)",
     "u": "https://guineenews.org/2026/06/20/assemblee-nationale-la-cour-supreme-devoile-les-noms-des-49-deputes-definitivement-elus-sur-la-liste-nationale/",
     "source_id": "GUI-SRC-003",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"guineenews.org\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"guineenews.org\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "APA News · Installation des 147 députés, fin du CNT (17 Jul 2026)",
@@ -71844,17 +72191,23 @@
     "t": "Miningmx (citing Financial Times) · Guinea gold crackdown kills 10 in clashes with police (16 Nov 2026)",
     "u": "https://miningmx.com/2026-11-16-guinea-gold-crackdown-kills-10-in-clashes-with-police/",
     "source_id": "GUI-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"miningmx.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"miningmx.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Gambiaj · Guinea expels 1,557 illegal gold miners, mostly Burkinabe and Malians (16 Nov 2026)",
     "u": "https://gambiaj.com/more-news/guinea-expels-1557-illegal-gold-miners-mostly-burkinabe-and-malians/",
     "source_id": "GUI-SRC-007",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"gambiaj.com\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"gambiaj.com\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Rio Times · Why Guinea expelled foreign gold miners (Nov 2026; secondary)",
@@ -72004,9 +72357,12 @@
     "u": "https://www.gov.uk/government/publications/overseas-business-risk-guinea/overseas-business-risk-guinea",
     "restored_from": "V60 backup — present in the pre-upgrade source set, displaced from the working copy by a sweep-script ref cap. Restored by union; nothing was discarded.",
     "source_id": "GUI-SRC-020",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"gov.uk\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "GOVERNMENT",
+    "source_interest": [
+     "political",
+     "institutional"
+    ],
+    "source_type_basis": "Classified from publishing domain \"gov.uk\" by suffix rule \"(^|\\.)(gov|go|gouv|gob)\\.[a-z]{2}$\" (source_map: suffix). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "AP / PBS · Guinea's junta leader wins presidency in first election since 2021 coup (Jan 2026)",
@@ -74338,9 +74694,12 @@
     "t": "Agence Europe · Military Mobility – EU Council and European Parliament reach provisional political agreement (10 Dec 2026; lede only)",
     "u": "https://agenceurope.eu/en/bulletin/article/14001/9/military-mobility-eu-council-and-european-parliament-reach-provisional-political-agreement",
     "source_id": "EUX-SRC-006",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"agenceurope.eu\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"agenceurope.eu\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Council of the EU · Military mobility (policy page, last reviewed 1 Jul 2026)",
@@ -74425,17 +74784,23 @@
     "t": "European Pravda · Hungary gives green light to opening of Clusters 2 and 3 for Ukraine (7 Oct 2026)",
     "u": "https://www.eurointegration.com.ua/eng/news/2026/10/7/7247137/",
     "source_id": "EUX-SRC-015",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"eurointegration.com.ua\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"eurointegration.com.ua\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "ua.news / European Truth · EU will not decide on Ukraine funding at the 15-16 October summit (13 Oct 2026)",
     "u": "https://ua.news/en/world/es-ne-ukhvaliuvatime-rishen-pro-finansuvannia-ukrayini-na-samiti-15-16-zhovtnia",
     "source_id": "EUX-SRC-016",
-    "source_type": "UNKNOWN",
-    "source_interest": "UNKNOWN",
-    "source_type_basis": "Domain \"ua.news\" not in the classification map. Left UNKNOWN rather than guessed."
+    "source_type": "LOCAL_JOURNALISM",
+    "source_interest": [
+     "commercial",
+     "political"
+    ],
+    "source_type_basis": "Classified from publishing domain \"ua.news\" (source_map: exact domain). This describes the publisher, not the reliability of the specific claim."
    },
    {
     "t": "Forbes · EU states revive push to use frozen Russian assets for Ukraine (1 Oct 2026)",
