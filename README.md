@@ -74,14 +74,17 @@ index.html               the deliverable, built from src/ and served by GitHub P
 src/db.json              all theater data: the single source of truth (edit here)
 src/shell.html           engine, boards, CSS, UI; build tokens for the data and the fonts
 src/fonts/               bundled woff2 fonts (OFL), inlined at build time
+src/source_map.json      publisher-domain map for source classification (edit, then npm run classify -- --write)
 scripts/guard.js         validation + coverage self-report; the build refuses on errors
 scripts/build.js         src/ -> index.html   (--check verifies without writing)
 scripts/audit.js         recomputes the QUALITY panel's checks (--strict, --update)
 scripts/auto_fix_db.js   reports mechanical data problems (--write applies them)
+scripts/classify_sources.js  classifies sources by publisher domain from src/source_map.json
+scripts/sweep_queue.js   writes docs/SWEEP_QUEUE.md: out-of-date theaters, ranked
 scripts/smoke.js         opens every board and theater tab in headless Chromium, offline
 test/                    pipeline tests (node --test, no dependencies)
 exports/                 KML export of the map layers
-docs/                    status, data audit, repository audit, changelog
+docs/                    status, data audit, repo audit, changelog, sweep queue, sweep briefs
 ```
 
 ## Workflow
@@ -89,6 +92,8 @@ docs/                    status, data audit, repository audit, changelog
 ```
 edit src/db.json and/or src/shell.html
 npm run check        # guard only
+npm run classify -- --write   # type any new sources from src/source_map.json
+npm run sweep-queue  # refresh docs/SWEEP_QUEUE.md
 npm run audit        # does the QUALITY panel still match the data?
 npm run audit -- --update   # if not: refresh the panel's numbers
 npm run build        # guard, then write index.html

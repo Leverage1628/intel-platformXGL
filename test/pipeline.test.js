@@ -39,6 +39,7 @@ guardFails('causation_established = true', db => {
   const t = db.find(t => Array.isArray(t.external) && t.external.length); t.external[0].causation_established = true;
 }, /causation_established=true/);
 guardFails('text placeholder in a list field', db => { db[0].gov = 'UNKNOWN'; }, /gov must be a list/);
+guardFails('source_type outside the taxonomy', db => { db[0].refs[0].source_type = 'BLOG'; }, /unknown source_type BLOG/);
 guardFails('unparseable as_of', db => { db[0].as_of = 'sometime'; }, /unparseable as_of/);
 
 // ---- auto_fix_db ----
@@ -110,6 +111,51 @@ test('audit --update repairs a stale QUALITY panel and is a no-op when current',
   assert.strictEqual(run('audit.js', '--update', '--db', f, '--shell', shell).status, 0);
   const r = run('audit.js', '--strict', '--db', f, '--shell', shell);
   assert.strictEqual(r.status, 0, r.stdout);
+});
+
+// ---- classify_sources ----
+test('classify_sources: dry run by default, never overrides, records the rule, idempotent', () => {
+  const db = realDb();
+  const t = db[0];
+  const keep = { ...t.refs[0], source_type: 'NGO', source_type_basis: 'hand-classified' };
+  t.refs = [
+    keep,
+    { t: 'x', u: 'https://edition.cnn.com/a', source_id: 'T-1' },                    // parent domain
+    { t: 'x', u: 'https://www.example-ministry.gov.zz/b', source_id: 'T-2' },        // suffix rule
+    { t: 'x', u: 'https://english.news.cn/c', source_id: 'T-3' },                    // state-affiliated
+    { t: 'x', u: 'https://no-such-publisher.example/d', source_id: 'T-4', source_type: 'UNKNOWN' },
+  ];
+  const f = writeDb(db);
+  const before = fs.readFileSync(f, 'utf8');
+  assert.match(run('classify_sources.js', '--db', f).stdout, /would change/);
+  assert.strictEqual(fs.readFileSync(f, 'utf8'), before, 'dry run must not write');
+
+  assert.strictEqual(run('classify_sources.js', '--db', f, '--write').status, 0);
+  const refs = JSON.parse(fs.readFileSync(f, 'utf8'))[0].refs;
+  assert.deepStrictEqual(refs[0], keep, 'existing classification must be untouched');
+  assert.strictEqual(refs[1].source_type, 'INVESTIGATIVE_JOURNALISM');
+  assert.match(refs[1].source_type_basis, /via parent "cnn.com"/);
+  assert.strictEqual(refs[2].source_type, 'GOVERNMENT');
+  assert.match(refs[2].source_type_basis, /suffix rule/);
+  assert.strictEqual(refs[3].source_type, 'UNKNOWN');
+  assert.match(refs[3].source_type_basis, /state-owned or state-run/);
+  assert.strictEqual(refs[4].source_type, 'UNKNOWN');
+  assert.match(refs[4].source_type_basis, /not in the classification map/);
+  assert.match(run('classify_sources.js', '--db', f).stdout, /^0 records would change/m, 'second run must be a no-op');
+});
+
+test('committed data is fully classified by the map (re-running changes nothing)', () => {
+  assert.match(run('classify_sources.js').stdout, /^0 records would change/m);
+});
+
+// ---- sweep queue ----
+test('docs/SWEEP_QUEUE.md is current and agrees with the audit', () => {
+  const r = run('sweep_queue.js', '--stdout');
+  assert.strictEqual(r.status, 0);
+  assert.strictEqual(fs.readFileSync(path.join(root, 'docs/SWEEP_QUEUE.md'), 'utf8'), r.stdout, 'run `npm run sweep-queue` and commit');
+  const queued = (r.stdout.match(/^\| \d+ \|/gm) || []).length;
+  const audit = JSON.parse(run('audit.js', '--json').stdout);
+  assert.strictEqual(queued, audit.by_check['25_sweep_lagging']);
 });
 
 // ---- build / deliverable ----
