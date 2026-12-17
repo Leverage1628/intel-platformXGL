@@ -2,6 +2,13 @@
 
 Newest first. Versions before the December 2026 cleanup were uploaded as built files with no release notes. Entries for them are limited to what the git history and the V61 docs record. Every pre-cleanup file is still in git history at commit `2c0f064`.
 
+## Monitoring (2026-12-17)
+
+- **Daily intel monitor:** a scheduled task, 04:23 UTC, that researches the top out-of-date theaters and opens a pull request with a sourced brief. It never edits the data. Its instructions require source-specific searches, because generic date queries mostly return old coverage. That lesson came from the batch-2 brief.
+- **Weekly source link check:** `scripts/linkcheck.js` plus a scheduled workflow. Read-only. It separates likely-dead links (404/410/no host) from sites that merely block bots or time out.
+- Second classification pass: 122 more sources (355 → 233 UNKNOWN, of which 92 are deliberately-unknown state outlets). QUALITY panel: 889 findings.
+- Sweep briefs: SEVERE batch 2, plus targeted retries. Iran-US and Venezuela upgraded.
+
 ## V61.1 data maintenance (2026-12-17)
 
 - **1,603 sources classified** by publisher domain, using `src/source_map.json`. It holds the 72 domains V61 had already classified, 235 curated publishers and organisational suffix rules. Unclassified sources fell from 1,958 to 355. Each one records the rule that fired in `source_type_basis`. Existing classifications were never overridden.
