@@ -36,6 +36,11 @@ const LIST_FIELDS = ['esc_history', 'leverage', 'gov', 'diplomacy', 'econlev', '
 DB.forEach(d => LIST_FIELDS.forEach(k => {
   if (d[k] != null && !Array.isArray(d[k])) errs.push(d.id + ' ' + k + ' must be a list, got ' + JSON.stringify(d[k]).slice(0, 40) + ' (use [] if nothing is recorded)');
 }));
+const SOURCE_TYPES = ['ACADEMIC', 'LOCAL_JOURNALISM', 'INVESTIGATIVE_JOURNALISM', 'CONSOLIDATED_RECORD', 'OSINT', 'GOVERNMENT',
+  'INTERNATIONAL_ORGANIZATION', 'NGO', 'MILITARY', 'UNKNOWN'];
+DB.forEach(d => (d.refs || []).forEach(r => {
+  if (r.source_type !== undefined && !SOURCE_TYPES.includes(r.source_type)) errs.push(d.id + ' source ' + r.source_id + ' has unknown source_type ' + r.source_type);
+}));
 const stg = ['mine', 'process', 'mid', 'end'];
 DB.forEach(d => (d.pipeline || []).forEach(p => { if (!stg.includes(p.stage)) errs.push(d.id + ' bad pipeline stage ' + p.stage); }));
 DB.forEach(d => (d.refs || []).forEach(r => { if (!r.t || !r.u || !/^https?:\/\//.test(r.u)) errs.push(d.id + ' malformed ref ' + (r.source_id || '')); }));

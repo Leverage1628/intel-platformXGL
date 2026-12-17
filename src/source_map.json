@@ -1,0 +1,2551 @@
+{
+ "_about": "Publisher-domain classification map for refs[].source_type, applied by scripts/classify_sources.js. A type describes the publisher, not the reliability of any specific claim. Edit this file and re-run the script; every assignment records the rule that fired in source_type_basis.",
+ "_rules": [
+  "1. Exact domain (www. stripped) in `domains`.",
+  "2. Nearest parent domain in `domains` (fr.allafrica.com -> allafrica.com).",
+  "3. Domain or parent in `state_affiliated`: left UNKNOWN on purpose; the taxonomy has no state-media type.",
+  "4. First matching `suffixes` rule (organisational top-level domains).",
+  "5. Otherwise UNKNOWN: not in the map, never guessed."
+ ],
+ "_taxonomy_notes": {
+  "INVESTIGATIVE_JOURNALISM": "Established international or major national newsrooms and wire services (as in V61: reuters.com, aljazeera.com).",
+  "LOCAL_JOURNALISM": "Regional, single-country or specialist outlets.",
+  "ACADEMIC": "Universities, journals and think tanks (V61 also put crisisgroup.org and cfr.org here).",
+  "state_affiliated": "V61 classified rferl.org and aa.com.tr as journalism before this rule existed; those are left as V61 classified them, for an analyst to revisit."
+ },
+ "default_interest": {
+  "ACADEMIC": [
+   "institutional",
+   "ideological"
+  ],
+  "LOCAL_JOURNALISM": [
+   "commercial",
+   "political"
+  ],
+  "INVESTIGATIVE_JOURNALISM": [
+   "commercial",
+   "political"
+  ],
+  "CONSOLIDATED_RECORD": [
+   "unknown"
+  ],
+  "OSINT": [
+   "institutional"
+  ],
+  "GOVERNMENT": [
+   "political",
+   "institutional"
+  ],
+  "INTERNATIONAL_ORGANIZATION": [
+   "institutional"
+  ],
+  "NGO": [
+   "ideological",
+   "institutional"
+  ],
+  "MILITARY": [
+   "military",
+   "institutional"
+  ]
+ },
+ "suffixes": [
+  {
+   "match": ".mil",
+   "type": "MILITARY"
+  },
+  {
+   "match": ".un.org",
+   "type": "INTERNATIONAL_ORGANIZATION"
+  },
+  {
+   "match": ".unmissions.org",
+   "type": "INTERNATIONAL_ORGANIZATION"
+  },
+  {
+   "match": ".europa.eu",
+   "type": "INTERNATIONAL_ORGANIZATION"
+  },
+  {
+   "match": ".au.int",
+   "type": "INTERNATIONAL_ORGANIZATION"
+  },
+  {
+   "match": ".gov",
+   "type": "GOVERNMENT"
+  },
+  {
+   "pattern": "\\.(gov|go|gouv|gob)\\.[a-z]{2}$",
+   "type": "GOVERNMENT"
+  },
+  {
+   "match": ".edu",
+   "type": "ACADEMIC"
+  },
+  {
+   "pattern": "\\.(edu|ac)\\.[a-z]{2}$",
+   "type": "ACADEMIC"
+  },
+  {
+   "match": ".liveuamap.com",
+   "type": "OSINT"
+  }
+ ],
+ "state_affiliated": [
+  "alhurra.com",
+  "anews.com.tr",
+  "app.com.pk",
+  "aps.dz",
+  "asean.bernama.com",
+  "bernama.com",
+  "chinadailyhk.com",
+  "en.people.cn",
+  "ena.et",
+  "english.ahram.org.eg",
+  "english.news.cn",
+  "focustaiwan.tw",
+  "ktpress.rw",
+  "news.cgtn.com",
+  "newsaf.cgtn.com",
+  "newtimes.co.rw",
+  "prensa-latina.cu",
+  "qna.org.qa",
+  "rfa.org",
+  "tehrantimes.com",
+  "telesurtv.net",
+  "thenationalnews.com",
+  "trtworld.com",
+  "ukrinform.net"
+ ],
+ "domains": {
+  "aa.com.tr": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "acleddata.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "aei.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "africacenter.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "africanews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "africansecurityanalysis.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "aljazeera.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "allafrica.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "asiatimes.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "balkans.liveuamap.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "blog.roninsgrips.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "blogs.worldbank.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional",
+    "financial"
+   ],
+   "origin": "V61"
+  },
+  "bloomberg.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "britannica.com": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "bti-project.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional",
+    "financial"
+   ],
+   "origin": "V61"
+  },
+  "bu.edu": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "caribbean360.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "caribbeanlife.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "caucasus.liveuamap.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "cepr.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "cfr.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "clashreport.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "coface.com": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "commonslibrary.parliament.uk": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "congress.gov": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "crisisgroup.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "criticalthreats.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "defence-blog.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "democracynow.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "dropsitenews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "eia.gov": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "en.wikipedia.org": {
+   "type": "CONSOLIDATED_RECORD",
+   "interest": [
+    "unknown"
+   ],
+   "origin": "V61"
+  },
+  "english.aawsat.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "euronews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "europeaninterest.eu": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "fdd.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "foreignexchanges.news": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "foxnews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "globalnews.ca": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "globalsecurity.org": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "globaltaiwan.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "hrw.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "imf.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional",
+    "financial"
+   ],
+   "origin": "V61"
+  },
+  "iraq.liveuamap.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "jam-news.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "jamestown.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "kashmir.liveuamap.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "kpler.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "kyivindependent.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "kyivpost.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "libya.liveuamap.com": {
+   "type": "OSINT",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "networkideas.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "npr.org": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "oc-media.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "odi.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "pbs.org": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "reuters.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "rferl.org": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "riotimesonline.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "salon.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "securitycouncilreport.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "spotlightpa.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "statehouse.gov.sl": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "stimson.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "V61"
+  },
+  "theasiacable.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "thenewhumanitarian.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "ideological",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "timesofisrael.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "tvbrics.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "ukmto.org": {
+   "type": "MILITARY",
+   "interest": [
+    "military",
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "unama.unmissions.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "V61"
+  },
+  "washingtonpost.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "V61"
+  },
+  "worldbank.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional",
+    "financial"
+   ],
+   "origin": "V61"
+  },
+  "38north.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "abc.net.au": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "abcnews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "actualite.cd": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "adf-magazine.com": {
+   "type": "MILITARY",
+   "interest": [
+    "military",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "afintl.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "afsc.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "al-monitor.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "alwihdainfo.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "amaniafrica-et.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "amnesty.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "amnesty.org.uk": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "apanews.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "apnews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "arabcenterdc.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "arabnews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "armscontrol.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "as-coa.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "asia.nikkei.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "asil.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "astanatimes.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "atlanticcouncil.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "au.int": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "axios.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "balkaninsight.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "ballotpedia.org": {
+   "type": "CONSOLIDATED_RECORD",
+   "interest": [
+    "unknown"
+   ],
+   "origin": "2026-12"
+  },
+  "bbc.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "bdnews24.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "bnionline.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "bostonglobe.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "business-standard.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "businessday.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "businessday.ng": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "businesstech.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "cameroonconcordnews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "carnegieendowment.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "cbc.ca": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "cbr.ru": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "cbsnews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "centerforpolitics.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "charter97.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "chathamhouse.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "chimpreports.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "citizen.digital": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "civicus.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "cna.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "cnbc.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "cnn.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "cp24.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "cpj.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "csis.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "cyprus-mail.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "dailymaverick.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "dailysabah.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "dakaractu.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "data.ipu.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "dawan.africa": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "dawn.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "deccanherald.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "digitallibrary.un.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "doctorswithoutborders.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "documents.un.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "ecfr.eu": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "egyptianstreets.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "elections.org.za": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "elections.ps": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "en.kaabtv.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "en.prothomalo.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "enca.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "eurasianet.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "euromaidanpress.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "ewn.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "fiia.fi": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "forbes.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "foreignpolicy.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "france24.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "freemalaysiatoday.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "freiheit.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "frontpageafricaonline.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "garoweonline.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "gazettengr.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "gcaptain.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "georgiatoday.ge": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "globalinitiative.net": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "globalr2p.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "gmanetwork.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "graphic.com.gh": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "gulfnews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "haaretz.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "haitiantimes.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "hespress.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "hiiraan.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "hurriyetdailynews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "i24news.tv": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "iai.it": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "icc-cpi.int": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "icj-cij.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "idea.int": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "iea.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "ifj.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "inquirer.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "intellinews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "interfax.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "iol.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "iranintl.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "iraqoilreport.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "irrawaddy.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "ispionline.it": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "israelhayom.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "issafrica.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "jamaica-gleaner.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "jamaicaobserver.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "japantimes.co.jp": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "jpost.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "jta.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "kas.de": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "kenyans.co.ke": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "khaleejtimes.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "khaosodenglish.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "khmertimeskh.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "koaci.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "koreatimes.co.kr": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "kurdistan24.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "leadership.ng": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "lenouvelliste.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "libyaobserver.ly": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "lloydslistintelligence.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "longwarjournal.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "lowyinstitute.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "malaymail.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "marinelink.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "maritime-executive.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "maroc.ma": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "mecouncil.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "meduza.io": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "mees.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "mexiconewsdaily.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "mg.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "middleeasteye.net": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "middleeastmonitor.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "militarnyi.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "mod.go.jp": {
+   "type": "MILITARY",
+   "interest": [
+    "military",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "mod.gov.rw": {
+   "type": "MILITARY",
+   "interest": [
+    "military",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "modernghana.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "monitor.co.ug": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "moroccoworldnews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "myanmar-now.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nation.africa": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nation.com.pk": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nationthailand.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nato.int": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "navalnews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nbcnews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "newarab.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "news.un.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "newsinfo.inquirer.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "newsweek.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nextcenturyfoundation.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "nilepost.co.ug": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nknews.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nonproliferation.eu": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "nst.com.my": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "nupi.no": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "nytimes.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "ochaopt.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "ohchr.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "opb.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "osw.waw.pl": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "peacenow.org.il": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "philstar.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "pollingagents.inecnigeria.org": {
+   "type": "GOVERNMENT",
+   "interest": [
+    "political",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "pravda.com.ua": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "premiumtimesng.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "press.un.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "pressafrik.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "promolex.md": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "prsindia.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "radiotamazuj.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "refugeesinternational.org": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "rnz.co.nz": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "rollcall.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "rte.ie": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "rudaw.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "saharareporters.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "saudigazette.com.sa": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "scmp.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "scroll.in": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "seneweb.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "shafaq.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "siasat.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "sipri.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "somaliguardian.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "standardmedia.co.ke": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "stripes.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "sudantribune.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "taipeitimes.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "taiwannews.com.tw": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "tandfonline.com": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "tchadinfos.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "the-star.co.ke": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "theafricareport.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thecitizen.co.tz": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thedailystar.net": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thedefensepost.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thediplomat.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thejakartapost.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "themedialine.org": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "themoscowtimes.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thenews.com.pk": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "theprint.in": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thesoufancenter.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "thestar.com.my": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thesun.ng": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thewire.in": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "thisdaylive.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "time.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "timep.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "timeslive.co.za": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "tribune.com.pk": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "tribune.net.ph": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "tribuneindia.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "turkishminute.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "ucigcc.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "un.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "unitedagainstnucleariran.com": {
+   "type": "NGO",
+   "interest": [
+    "ideological",
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "unocha.org": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "unscr.com": {
+   "type": "CONSOLIDATED_RECORD",
+   "interest": [
+    "unknown"
+   ],
+   "origin": "2026-12"
+  },
+  "upi.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "usnews.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "vanguardngr.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "vifindia.org": {
+   "type": "ACADEMIC",
+   "interest": [
+    "institutional",
+    "ideological"
+   ],
+   "origin": "2026-12"
+  },
+  "washingtontimes.com": {
+   "type": "INVESTIGATIVE_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "who.int": {
+   "type": "INTERNATIONAL_ORGANIZATION",
+   "interest": [
+    "institutional"
+   ],
+   "origin": "2026-12"
+  },
+  "wtop.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  },
+  "ynetnews.com": {
+   "type": "LOCAL_JOURNALISM",
+   "interest": [
+    "commercial",
+    "political"
+   ],
+   "origin": "2026-12"
+  }
+ }
+}
