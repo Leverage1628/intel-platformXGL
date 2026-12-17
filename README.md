@@ -81,6 +81,7 @@ scripts/audit.js         recomputes the QUALITY panel's checks (--strict, --upda
 scripts/auto_fix_db.js   reports mechanical data problems (--write applies them)
 scripts/classify_sources.js  classifies sources by publisher domain from src/source_map.json
 scripts/sweep_queue.js   writes docs/SWEEP_QUEUE.md: out-of-date theaters, ranked
+scripts/linkcheck.js     checks every source URL; dead links listed (weekly in CI)
 scripts/smoke.js         opens every board and theater tab in headless Chromium, offline
 test/                    pipeline tests (node --test, no dependencies)
 exports/                 KML export of the map layers
@@ -103,6 +104,11 @@ git commit src/ index.html
 ```
 
 All scripts accept `--db path` to run against a copy of the data.
+
+## Monitoring
+
+- **Daily intel monitor** (a scheduled Claude task, 04:23 UTC): researches the top out-of-date theaters in `docs/SWEEP_QUEUE.md` and opens a pull request with a sourced brief in `docs/sweeps/`. It never edits the data; findings go to an analyst.
+- **Weekly link check** (`.github/workflows/linkcheck.yml`, Mondays): checks every source URL and lists likely-dead links in the run summary. Run it any time from the Actions tab ("Run workflow").
 
 CI (`.github/workflows/ci.yml`) runs on every pull request and push to `main`. It runs a dry run of the repair script, the guard, the build check, the audit, the tests and the browser smoke test. It fails if the committed `index.html` doesn't match a fresh build from `src/`, or if the QUALITY panel has drifted from the data. Merging to `main` publishes through GitHub Pages. Requires Node 18 or later; the only dependency is Playwright, for the smoke test.
 

@@ -13,7 +13,8 @@
     "ci": "node scripts/build.js --check && node scripts/audit.js && node --test test/pipeline.test.js",
     "smoke": "node scripts/smoke.js",
     "classify": "node scripts/classify_sources.js",
-    "sweep-queue": "node scripts/sweep_queue.js"
+    "sweep-queue": "node scripts/sweep_queue.js",
+    "linkcheck": "node scripts/linkcheck.js"
   },
   "engines": {
     "node": ">=18"
