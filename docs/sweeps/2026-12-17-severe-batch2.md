@@ -10,8 +10,8 @@ These are queue positions 12–17. Positions 6–11 (DRC, Pakistan–Afghanistan
 |---|---|---|---|
 | `lakurawa` | 22 Oct | **Possibly new.** Commander's threat video (3 Dec) and Borgu attacks (1 Dec) | Read SaharaReporters 3 Dec, confirm attribution |
 | `russia-domestic` | 17 Nov | **Possibly new.** Official growth figure of 1 Dec | Confirm the Reshetnikov quote from a primary source |
-| `benin-togo` | 17 Oct | **Inconclusive.** Nothing dated after March 2026 returned | Source-specific search |
-| `venezuela` | 16 Nov | **Inconclusive.** Only Jan 2026 coverage returned | Source-specific search (Maduro trial, oil arrangements) |
+| `benin-togo` | 17 Oct | **Inconclusive** after two queries (generic, then Long War Journal / JNIM). Nothing dated after March 2026 | ACLED Togo/Benin country pages, Beninese press |
+| `venezuela` | 16 Nov | **Possibly new** (targeted retry). Maduro trial reportedly set for June 2027, not in `horizon` | Confirm the trial date from court records or Reuters/AP, add to `horizon` |
 | `south-china-sea` | 16 Nov | **Inconclusive.** Nothing after June 2026 returned | Philippine Coast Guard statements, AMTI |
 | `cameroon` | 27 Nov | **Inconclusive.** Only 2018–2025 coverage returned | Source-specific search |
 
@@ -38,7 +38,11 @@ Inconclusive. The newest result is the March 2026 attack that killed 15 soldiers
 
 ## `venezuela` (esc 71, data as of 16 Nov)
 
-Inconclusive. Results were January 2026 live blogs: Maduro's capture, the Rodríguez interim government, oil transfers. All of that is already in the record. Search for the state of the Maduro trial and US–Venezuela oil arrangements in December. Reference: [CFR Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker/conflict/instability-venezuela)
+The generic search returned only January 2026 coverage. A targeted retry (Rodríguez, Maduro, trial) found:
+
+- **Maduro's federal trial (SDNY) reportedly set for June 2027.** US prosecutors proposed a June 2027 start in July, and amNY reports the trial "set next June". The exact date isn't confirmed. The record mentions the trial, but its `horizon` holds only two July 2027 items, so this decision point is missing. Sources: [amNY](https://www.amny.com/new-york/maduro-federal-trial-set-next-june/), [Emol, 22 Jul 2026](https://www.emol.com/noticias/Internacional/2026/07/22/1206328/fiscalia-eeuu-nicolas-maduro.html)
+- Context, already broadly covered: the State Department formally recognised Delcy Rodríguez as acting head of state in a letter to the Maduro trial judge ([N+](https://www.nmas.com.mx/internacional/departamento-de-estado-de-eua-notifica-a-tribunal-de-ny-que-reconoce-a-presidenta-de-venezuela/)). Reuters reported in March 2026 that the US had threatened to indict her.
+- Still not found: December developments (oil arrangements, US posture).
 
 ## `south-china-sea` (esc 71, data as of 16 Nov)
 
