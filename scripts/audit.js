@@ -68,6 +68,7 @@ const shell = fs.readFileSync(shellFile, 'utf8');
 const m = shell.match(/const QAREPORT = (\{.*?\});\n/s);
 const embedded = m ? JSON.parse(m[1]) : null;
 
+(function main() {
 const findings = [];
 const byCheck = {};
 for (const [check, sev, detail, run] of CHECKS) {
@@ -80,8 +81,9 @@ const untyped = sources.filter(([, r]) => r.source_type === undefined).length;
 const totals = { theaters: DB.length, claims: claims.length, sources: sources.length, external_relations: rels.length };
 
 if (argv.includes('--json')) {
-  console.log(JSON.stringify({ totals, by_check: byCheck, carried, sources_without_type_field: untyped, findings }, null, 2));
-  process.exit(0);
+  // Exit only after the write drains: process.exit() can truncate large output on a pipe.
+  process.stdout.write(JSON.stringify({ totals, by_check: byCheck, carried, sources_without_type_field: untyped, findings }, null, 2) + '\n', () => process.exit(0));
+  return;
 }
 
 if (argv.includes('--update')) {
@@ -137,3 +139,4 @@ if (!embedded) console.log('WARN  no QAREPORT found in ' + path.relative(root, s
 else if (drift.length) console.log('WARN  QUALITY panel is out of date with the data: ' + drift.join(', ') + '\n      Fix: npm run audit -- --update && npm run build');
 else console.log('QUALITY panel matches the data on all recomputed checks.');
 process.exit(argv.includes('--strict') && drift.length ? 1 : 0);
+})();

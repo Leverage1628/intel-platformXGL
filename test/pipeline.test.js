@@ -148,6 +148,16 @@ test('committed data is fully classified by the map (re-running changes nothing)
   assert.match(run('classify_sources.js').stdout, /^0 records would change/m);
 });
 
+// ---- sweep queue ----
+test('docs/SWEEP_QUEUE.md is current and agrees with the audit', () => {
+  const r = run('sweep_queue.js', '--stdout');
+  assert.strictEqual(r.status, 0);
+  assert.strictEqual(fs.readFileSync(path.join(root, 'docs/SWEEP_QUEUE.md'), 'utf8'), r.stdout, 'run `npm run sweep-queue` and commit');
+  const queued = (r.stdout.match(/^\| \d+ \|/gm) || []).length;
+  const audit = JSON.parse(run('audit.js', '--json').stdout);
+  assert.strictEqual(queued, audit.by_check['25_sweep_lagging']);
+});
+
 // ---- build / deliverable ----
 test('index.html is up to date with src/', () => {
   const r = run('build.js', '--check');
