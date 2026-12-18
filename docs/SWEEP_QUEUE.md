@@ -49,9 +49,9 @@ A sweep is research: check current reporting, then either update the record with
 | 37 | `geopolitical` Geopolitical Blocs | 60 | ELEVATED | 16 Oct 2026 | 58d |  | Not searched ([2026-12-18-elevated-batch4](sweeps/2026-12-18-elevated-batch4.md)) |
 | 38 | `balkans` Western Balkans | 60 | ELEVATED | 3 Nov 2026 | 40d |  | New material ([2026-12-18-elevated-batch4](sweeps/2026-12-18-elevated-batch4.md)) |
 | 39 | `ghana` Ghana | 58 | ELEVATED | 22 Sep 2026 | 82d |  |  |
-| 40 | `kenya` Kenya | 58 | ELEVATED | 19 Oct 2026 | 55d |  |  |
-| 41 | `south-africa` South Africa | 58 | ELEVATED | 27 Nov 2026 | 16d |  |  |
-| 42 | `georgia` Georgia | 57 | ELEVATED | 1 Dec 2026 | 12d |  |  |
+| 40 | `kenya` Kenya | 58 | ELEVATED | 19 Oct 2026 | 55d |  | New material ([2026-12-18-elevated-batch5](sweeps/2026-12-18-elevated-batch5.md)) |
+| 41 | `south-africa` South Africa | 58 | ELEVATED | 27 Nov 2026 | 16d |  | New material ([2026-12-18-elevated-batch5](sweeps/2026-12-18-elevated-batch5.md)) |
+| 42 | `georgia` Georgia | 57 | ELEVATED | 1 Dec 2026 | 12d |  | Possibly new, low weight ([2026-12-18-elevated-batch5](sweeps/2026-12-18-elevated-batch5.md)) |
 | 43 | `saudi` Saudi Arabia | 56 | ELEVATED | 22 Oct 2026 | 52d |  |  |
 | 44 | `brazil` Brazil | 55 | ELEVATED | 27 Oct 2026 | 47d |  |  |
 | 45 | `zimbabwe` Zimbabwe | 55 | ELEVATED | 21 Nov 2026 | 22d |  |  |
