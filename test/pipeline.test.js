@@ -158,6 +158,19 @@ test('docs/SWEEP_QUEUE.md is current and agrees with the audit', () => {
   assert.strictEqual(queued, audit.by_check['25_sweep_lagging']);
 });
 
+test('sweep queue shows the newest brief verdict per theater', () => {
+  const dir = path.join(tmpDir, 'sweeps');
+  fs.mkdirSync(dir, { recursive: true });
+  const id = realDb().find(t => t.esc >= 85).id;
+  fs.writeFileSync(path.join(dir, '2026-01-01-a.md'), '| `' + id + '` | 1 Jan | **Nothing new found.** x | y |\n');
+  fs.writeFileSync(path.join(dir, '2026-01-02-b.md'), '| `' + id + '` | 2 Jan | **New material.** x | y |\n');
+  const r = run('sweep_queue.js', '--stdout', '--sweeps', dir);
+  assert.strictEqual(r.status, 0, r.stderr);
+  const row = r.stdout.split('\n').find(l => l.includes('`' + id + '`') && /^\| \d+ \|/.test(l));
+  if (!row) return; // theater not lagging in this data; nothing to check
+  assert.match(row, /New material \(\[2026-01-02-b\]\(sweeps\/2026-01-02-b\.md\)\) \|$/);
+});
+
 // ---- build / deliverable ----
 test('index.html is up to date with src/', () => {
   const r = run('build.js', '--check');

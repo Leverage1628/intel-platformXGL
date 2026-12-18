@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Writes docs/SWEEP_QUEUE.md: theaters whose data is more than N days older than the newest
 // theater, ranked by escalation, then by lag. Regenerate after every sweep.
-// Usage: node scripts/sweep_queue.js [--db path] [--days N] [--out path] [--stdout]
+// Usage: node scripts/sweep_queue.js [--db path] [--days N] [--out path] [--sweeps dir] [--stdout]
 (function main() {
 const fs = require('fs');
 const path = require('path');
@@ -16,6 +16,20 @@ const dated = DB.filter(t => dt(t.as_of));
 const newest = Math.max(...dated.map(t => dt(t.as_of)));
 const newestLabel = dated.find(t => dt(t.as_of) === newest).as_of;
 const iso = ms => new Date(ms).toISOString().slice(0, 10);
+
+// Latest research-brief verdict per theater, from the summary tables in docs/sweeps/*.md
+// (rows shaped "| `id` | as of | **Verdict.** ... | next step |"). Later files win.
+const sweepsDir = path.resolve(opt('--sweeps', path.join(root, 'docs/sweeps')));
+const briefs = {};
+if (fs.existsSync(sweepsDir)) {
+  for (const f of fs.readdirSync(sweepsDir).filter(f => f.endsWith('.md')).sort()) {
+    for (const line of fs.readFileSync(path.join(sweepsDir, f), 'utf8').split('\n')) {
+      const m = line.match(/^\|\s*`([a-z0-9-]+)`\s*\|[^|]*\|\s*\*\*([^*]+?)\.?\*\*/);
+      if (m) briefs[m[1]] = { verdict: m[2].trim(), file: f };
+    }
+  }
+}
+const briefCell = id => briefs[id] ? briefs[id].verdict + ' ([' + briefs[id].file.replace(/\.md$/, '') + '](sweeps/' + briefs[id].file + '))' : '';
 const rows = dated.map(t => {
   const lag = Math.round((newest - dt(t.as_of)) / 864e5);
   const passed = (t.horizon || []).filter(h => !h.superseded && h.date && Date.parse(h.date) <= newest && Date.parse(h.date) > dt(t.as_of));
@@ -31,15 +45,17 @@ const lines = [
   '',
   'A sweep is research: check current reporting, then either update the record with sources (`checkmode: SWEPT`) or confirm nothing material changed (`checkmode: CHECKED`). Then advance `as_of`.',
   '',
-  '| # | Theater | Esc | Tier | Data as of | Behind | Horizon passed since last sweep |',
-  '|---|---|---|---|---|---|---|',
+  '"Latest brief" is the verdict from the newest research brief in `docs/sweeps/` that covers the theater. A brief is not a sweep: its findings still need entering (or a `CHECKED` mark) before the theater leaves this queue.',
+  '',
+  '| # | Theater | Esc | Tier | Data as of | Behind | Horizon passed since last sweep | Latest brief |',
+  '|---|---|---|---|---|---|---|---|',
   ...rows.map((r, i) => '| ' + (i + 1) + ' | `' + r.t.id + '` ' + r.t.name.split(' — ')[0] + ' | ' + r.t.esc + ' | ' + r.t.tier + ' | ' + r.t.as_of + ' | ' + r.lag + 'd | ' +
-    (r.passed.length ? r.passed.map(h => h.date + ': ' + String(h.event || h.what || h.label || '').replace(/\|/g, '/').slice(0, 70)).join('<br>') : '') + ' |'),
+    (r.passed.length ? r.passed.map(h => h.date + ': ' + String(h.event || h.what || h.label || '').replace(/\|/g, '/').slice(0, 70)).join('<br>') : '') + ' | ' + briefCell(r.t.id) + ' |'),
   '',
 ];
 const out = lines.join('\n');
 if (argv.includes('--stdout')) { process.stdout.write(out); return; }
 const file = path.resolve(opt('--out', path.join(root, 'docs/SWEEP_QUEUE.md')));
 fs.writeFileSync(file, out);
-console.log('wrote ' + path.relative(root, file) + ': ' + rows.length + ' theaters queued');
+console.log('wrote ' + path.relative(root, file) + ': ' + rows.length + ' theaters queued, ' + rows.filter(r => briefs[r.t.id]).length + ' with a research brief');
 })();
