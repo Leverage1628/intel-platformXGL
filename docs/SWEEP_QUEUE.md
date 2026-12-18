@@ -6,64 +6,66 @@
 
 A sweep is research: check current reporting, then either update the record with sources (`checkmode: SWEPT`) or confirm nothing material changed (`checkmode: CHECKED`). Then advance `as_of`.
 
-| # | Theater | Esc | Tier | Data as of | Behind | Horizon passed since last sweep |
-|---|---|---|---|---|---|---|
-| 1 | `iran-us` US–Israel vs. Iran | 97 | CRITICAL | 3 Dec 2026 | 10d |  |
-| 2 | `chokepoints` Maritime Chokepoints | 94 | CRITICAL | 3 Dec 2026 | 10d |  |
-| 3 | `niger` Niger | 88 | CRITICAL | 3 Dec 2026 | 10d |  |
-| 4 | `myanmar` Myanmar | 88 | CRITICAL | 3 Dec 2026 | 10d |  |
-| 5 | `ukraine` Russia–Ukraine War | 85 | CRITICAL | 4 Dec 2026 | 9d |  |
-| 6 | `drc` DRC | 82 | SEVERE | 3 Dec 2026 | 10d |  |
-| 7 | `pak-afg` Pakistan–Afghanistan War | 82 | SEVERE | 3 Dec 2026 | 10d |  |
-| 8 | `lebanon` Lebanon | 78 | SEVERE | 3 Dec 2026 | 10d |  |
-| 9 | `ethiopia` Ethiopia | 78 | SEVERE | 3 Dec 2026 | 10d |  |
-| 10 | `chad` Chad | 76 | SEVERE | 14 Nov 2026 | 29d |  |
-| 11 | `colombia` Colombia | 76 | SEVERE | 3 Dec 2026 | 10d |  |
-| 12 | `lakurawa` Lakurawa | 74 | SEVERE | 22 Oct 2026 | 52d |  |
-| 13 | `benin-togo` Benin & Togo | 72 | SEVERE | 17 Oct 2026 | 57d |  |
-| 14 | `russia-domestic` Russia | 72 | SEVERE | 17 Nov 2026 | 26d |  |
-| 15 | `venezuela` Venezuela | 71 | SEVERE | 16 Nov 2026 | 27d |  |
-| 16 | `south-china-sea` South China Sea | 71 | SEVERE | 16 Nov 2026 | 27d |  |
-| 17 | `syria` Syria | 71 | SEVERE | 16 Nov 2026 | 27d |  |
-| 18 | `nato-flank` NATO Eastern Flank | 71 | SEVERE | 17 Nov 2026 | 26d |  |
-| 19 | `cameroon` Cameroon | 71 | SEVERE | 27 Nov 2026 | 16d |  |
-| 20 | `uae-gulf` UAE | 70 | SEVERE | 22 Oct 2026 | 52d |  |
-| 21 | `korea` Korean Peninsula | 70 | SEVERE | 16 Nov 2026 | 27d |  |
-| 22 | `iraq` Iraq | 69 | ELEVATED | 17 Nov 2026 | 26d |  |
-| 23 | `china` China | 68 | ELEVATED | 22 Oct 2026 | 52d |  |
-| 24 | `turkey` Turkey | 68 | ELEVATED | 17 Nov 2026 | 26d |  |
-| 25 | `libya` Libya | 67 | ELEVATED | 3 Nov 2026 | 40d |  |
-| 26 | `cuba` Cuba | 66 | ELEVATED | 22 Oct 2026 | 52d |  |
-| 27 | `kashmir` India-Pakistan | 66 | ELEVATED | 22 Oct 2026 | 52d |  |
-| 28 | `burundi` Burundi | 66 | ELEVATED | 5 Nov 2026 | 38d |  |
-| 29 | `jordan` Jordan | 66 | ELEVATED | 10 Nov 2026 | 33d |  |
-| 30 | `car` Central African Republic | 66 | ELEVATED | 14 Nov 2026 | 29d |  |
-| 31 | `belarus` Belarus | 64 | ELEVATED | 23 Oct 2026 | 51d |  |
-| 32 | `uganda` Uganda | 64 | ELEVATED | 23 Oct 2026 | 51d |  |
-| 33 | `oman` Oman | 64 | ELEVATED | 21 Nov 2026 | 22d |  |
-| 34 | `cote-divoire` Côte d'Ivoire | 62 | ELEVATED | 16 Oct 2026 | 58d |  |
-| 35 | `morocco` Morocco | 62 | ELEVATED | 3 Nov 2026 | 40d |  |
-| 36 | `moldova` Moldova | 61 | ELEVATED | 21 Nov 2026 | 22d |  |
-| 37 | `geopolitical` Geopolitical Blocs | 60 | ELEVATED | 16 Oct 2026 | 58d |  |
-| 38 | `balkans` Western Balkans | 60 | ELEVATED | 3 Nov 2026 | 40d |  |
-| 39 | `ghana` Ghana | 58 | ELEVATED | 22 Sep 2026 | 82d |  |
-| 40 | `kenya` Kenya | 58 | ELEVATED | 19 Oct 2026 | 55d |  |
-| 41 | `south-africa` South Africa | 58 | ELEVATED | 27 Nov 2026 | 16d |  |
-| 42 | `georgia` Georgia | 57 | ELEVATED | 1 Dec 2026 | 12d |  |
-| 43 | `saudi` Saudi Arabia | 56 | ELEVATED | 22 Oct 2026 | 52d |  |
-| 44 | `brazil` Brazil | 55 | ELEVATED | 27 Oct 2026 | 47d |  |
-| 45 | `zimbabwe` Zimbabwe | 55 | ELEVATED | 21 Nov 2026 | 22d |  |
-| 46 | `algeria` Algeria | 54 | GUARDED | 22 Sep 2026 | 82d |  |
-| 47 | `indonesia` Indonesia | 52 | GUARDED | 25 Sep 2026 | 79d |  |
-| 48 | `egypt` Egypt | 52 | GUARDED | 25 Sep 2026 | 79d |  |
-| 49 | `zambia` Zambia | 52 | GUARDED | 25 Sep 2026 | 79d |  |
-| 50 | `eu` European Union | 52 | GUARDED | 22 Oct 2026 | 52d |  |
-| 51 | `tanzania` Tanzania | 52 | GUARDED | 21 Nov 2026 | 22d |  |
-| 52 | `bangladesh` Bangladesh | 50 | GUARDED | 25 Sep 2026 | 79d |  |
-| 53 | `angola` Angola | 48 | GUARDED | 19 Oct 2026 | 55d |  |
-| 54 | `thailand-cambodia` Thailand-Cambodia | 48 | GUARDED | 21 Nov 2026 | 22d |  |
-| 55 | `kazakhstan` Kazakhstan | 46 | GUARDED | 25 Sep 2026 | 79d |  |
-| 56 | `sierra-leone` Sierra Leone | 46 | GUARDED | 25 Sep 2026 | 79d |  |
-| 57 | `caucasus` South Caucasus | 45 | GUARDED | 17 Oct 2026 | 57d |  |
-| 58 | `liberia` Liberia | 44 | GUARDED | 25 Sep 2026 | 79d |  |
-| 59 | `jamaica` Jamaica | 42 | GUARDED | 19 Oct 2026 | 55d |  |
+"Latest brief" is the verdict from the newest research brief in `docs/sweeps/` that covers the theater. A brief is not a sweep: its findings still need entering (or a `CHECKED` mark) before the theater leaves this queue.
+
+| # | Theater | Esc | Tier | Data as of | Behind | Horizon passed since last sweep | Latest brief |
+|---|---|---|---|---|---|---|---|
+| 1 | `iran-us` US–Israel vs. Iran | 97 | CRITICAL | 3 Dec 2026 | 10d |  | New material ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
+| 2 | `chokepoints` Maritime Chokepoints | 94 | CRITICAL | 3 Dec 2026 | 10d |  | Possibly new ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
+| 3 | `niger` Niger | 88 | CRITICAL | 3 Dec 2026 | 10d |  | Nothing new found ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
+| 4 | `myanmar` Myanmar | 88 | CRITICAL | 3 Dec 2026 | 10d |  | Nothing new found ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
+| 5 | `ukraine` Russia–Ukraine War | 85 | CRITICAL | 4 Dec 2026 | 9d |  | New material ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
+| 6 | `drc` DRC | 82 | SEVERE | 3 Dec 2026 | 10d |  | New material ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 7 | `pak-afg` Pakistan–Afghanistan War | 82 | SEVERE | 3 Dec 2026 | 10d |  | New material ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 8 | `lebanon` Lebanon | 78 | SEVERE | 3 Dec 2026 | 10d |  | Possibly new ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 9 | `ethiopia` Ethiopia | 78 | SEVERE | 3 Dec 2026 | 10d |  | Inconclusive ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 10 | `chad` Chad | 76 | SEVERE | 14 Nov 2026 | 29d |  | Inconclusive ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 11 | `colombia` Colombia | 76 | SEVERE | 3 Dec 2026 | 10d |  | New material ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 12 | `lakurawa` Lakurawa | 74 | SEVERE | 22 Oct 2026 | 52d |  | Possibly new ([2026-12-17-severe-batch2](sweeps/2026-12-17-severe-batch2.md)) |
+| 13 | `benin-togo` Benin & Togo | 72 | SEVERE | 17 Oct 2026 | 57d |  | Inconclusive ([2026-12-17-severe-batch2](sweeps/2026-12-17-severe-batch2.md)) |
+| 14 | `russia-domestic` Russia | 72 | SEVERE | 17 Nov 2026 | 26d |  | Possibly new ([2026-12-17-severe-batch2](sweeps/2026-12-17-severe-batch2.md)) |
+| 15 | `venezuela` Venezuela | 71 | SEVERE | 16 Nov 2026 | 27d |  | Possibly new ([2026-12-17-severe-batch2](sweeps/2026-12-17-severe-batch2.md)) |
+| 16 | `south-china-sea` South China Sea | 71 | SEVERE | 16 Nov 2026 | 27d |  | Inconclusive ([2026-12-17-severe-batch2](sweeps/2026-12-17-severe-batch2.md)) |
+| 17 | `syria` Syria | 71 | SEVERE | 16 Nov 2026 | 27d |  | New material ([2026-12-17-severe-batch3](sweeps/2026-12-17-severe-batch3.md)) |
+| 18 | `nato-flank` NATO Eastern Flank | 71 | SEVERE | 17 Nov 2026 | 26d |  | Nothing new found ([2026-12-17-severe-batch3](sweeps/2026-12-17-severe-batch3.md)) |
+| 19 | `cameroon` Cameroon | 71 | SEVERE | 27 Nov 2026 | 16d |  | Inconclusive ([2026-12-17-severe-batch2](sweeps/2026-12-17-severe-batch2.md)) |
+| 20 | `uae-gulf` UAE | 70 | SEVERE | 22 Oct 2026 | 52d |  | Nothing new found ([2026-12-17-severe-batch3](sweeps/2026-12-17-severe-batch3.md)) |
+| 21 | `korea` Korean Peninsula | 70 | SEVERE | 16 Nov 2026 | 27d |  | New material ([2026-12-17-severe-batch3](sweeps/2026-12-17-severe-batch3.md)) |
+| 22 | `iraq` Iraq | 69 | ELEVATED | 17 Nov 2026 | 26d |  | Possibly new ([2026-12-17-elevated-batch1](sweeps/2026-12-17-elevated-batch1.md)) |
+| 23 | `china` China | 68 | ELEVATED | 22 Oct 2026 | 52d |  | Inconclusive ([2026-12-17-elevated-batch1](sweeps/2026-12-17-elevated-batch1.md)) |
+| 24 | `turkey` Turkey | 68 | ELEVATED | 17 Nov 2026 | 26d |  | Nothing new found ([2026-12-17-elevated-batch1](sweeps/2026-12-17-elevated-batch1.md)) |
+| 25 | `libya` Libya | 67 | ELEVATED | 3 Nov 2026 | 40d |  | Inconclusive, one small item ([2026-12-17-elevated-batch1](sweeps/2026-12-17-elevated-batch1.md)) |
+| 26 | `cuba` Cuba | 66 | ELEVATED | 22 Oct 2026 | 52d |  | Possibly new ([2026-12-17-elevated-batch2](sweeps/2026-12-17-elevated-batch2.md)) |
+| 27 | `kashmir` India-Pakistan | 66 | ELEVATED | 22 Oct 2026 | 52d |  | Possibly new, single source ([2026-12-17-elevated-batch2](sweeps/2026-12-17-elevated-batch2.md)) |
+| 28 | `burundi` Burundi | 66 | ELEVATED | 5 Nov 2026 | 38d |  | Possibly new ([2026-12-17-elevated-batch2](sweeps/2026-12-17-elevated-batch2.md)) |
+| 29 | `jordan` Jordan | 66 | ELEVATED | 10 Nov 2026 | 33d |  | Inconclusive ([2026-12-17-elevated-batch2](sweeps/2026-12-17-elevated-batch2.md)) |
+| 30 | `car` Central African Republic | 66 | ELEVATED | 14 Nov 2026 | 29d |  | Nothing new found ([2026-12-17-elevated-batch2](sweeps/2026-12-17-elevated-batch2.md)) |
+| 31 | `belarus` Belarus | 64 | ELEVATED | 23 Oct 2026 | 51d |  | Possibly new, partisan sources ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
+| 32 | `uganda` Uganda | 64 | ELEVATED | 23 Oct 2026 | 51d |  | Nothing new found ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
+| 33 | `oman` Oman | 64 | ELEVATED | 21 Nov 2026 | 22d |  | Nothing new found ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
+| 34 | `cote-divoire` Côte d'Ivoire | 62 | ELEVATED | 16 Oct 2026 | 58d |  | Nothing new found ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
+| 35 | `morocco` Morocco | 62 | ELEVATED | 3 Nov 2026 | 40d |  | New material ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
+| 36 | `moldova` Moldova | 61 | ELEVATED | 21 Nov 2026 | 22d |  |  |
+| 37 | `geopolitical` Geopolitical Blocs | 60 | ELEVATED | 16 Oct 2026 | 58d |  |  |
+| 38 | `balkans` Western Balkans | 60 | ELEVATED | 3 Nov 2026 | 40d |  |  |
+| 39 | `ghana` Ghana | 58 | ELEVATED | 22 Sep 2026 | 82d |  |  |
+| 40 | `kenya` Kenya | 58 | ELEVATED | 19 Oct 2026 | 55d |  |  |
+| 41 | `south-africa` South Africa | 58 | ELEVATED | 27 Nov 2026 | 16d |  |  |
+| 42 | `georgia` Georgia | 57 | ELEVATED | 1 Dec 2026 | 12d |  |  |
+| 43 | `saudi` Saudi Arabia | 56 | ELEVATED | 22 Oct 2026 | 52d |  |  |
+| 44 | `brazil` Brazil | 55 | ELEVATED | 27 Oct 2026 | 47d |  |  |
+| 45 | `zimbabwe` Zimbabwe | 55 | ELEVATED | 21 Nov 2026 | 22d |  |  |
+| 46 | `algeria` Algeria | 54 | GUARDED | 22 Sep 2026 | 82d |  |  |
+| 47 | `indonesia` Indonesia | 52 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 48 | `egypt` Egypt | 52 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 49 | `zambia` Zambia | 52 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 50 | `eu` European Union | 52 | GUARDED | 22 Oct 2026 | 52d |  |  |
+| 51 | `tanzania` Tanzania | 52 | GUARDED | 21 Nov 2026 | 22d |  |  |
+| 52 | `bangladesh` Bangladesh | 50 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 53 | `angola` Angola | 48 | GUARDED | 19 Oct 2026 | 55d |  |  |
+| 54 | `thailand-cambodia` Thailand-Cambodia | 48 | GUARDED | 21 Nov 2026 | 22d |  |  |
+| 55 | `kazakhstan` Kazakhstan | 46 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 56 | `sierra-leone` Sierra Leone | 46 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 57 | `caucasus` South Caucasus | 45 | GUARDED | 17 Oct 2026 | 57d |  |  |
+| 58 | `liberia` Liberia | 44 | GUARDED | 25 Sep 2026 | 79d |  |  |
+| 59 | `jamaica` Jamaica | 42 | GUARDED | 19 Oct 2026 | 55d |  |  |
