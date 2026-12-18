@@ -44,8 +44,9 @@ const classify = r => {
   if (r.error) return /ENOTFOUND|EAI_AGAIN/.test(r.error) ? 'dead' : 'unreachable';
   if (r.status < 400) return 'ok';
   if ([404, 410].includes(r.status)) return 'dead';
-  if ([401, 403, 429, 451].includes(r.status) || r.status >= 500) return 'unreachable';
-  return 'dead';
+  // Only 404/410 are evidence a page is gone. Anything else (401/402/403/406/429/451,
+  // 5xx, odd 4xx) is usually a paywall or bot filter refusing an automated client.
+  return 'unreachable';
 };
 
 (async () => {
