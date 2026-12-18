@@ -45,9 +45,9 @@ A sweep is research: check current reporting, then either update the record with
 | 33 | `oman` Oman | 64 | ELEVATED | 21 Nov 2026 | 22d |  | Nothing new found ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
 | 34 | `cote-divoire` Côte d'Ivoire | 62 | ELEVATED | 16 Oct 2026 | 58d |  | Nothing new found ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
 | 35 | `morocco` Morocco | 62 | ELEVATED | 3 Nov 2026 | 40d |  | New material ([2026-12-18-elevated-batch3](sweeps/2026-12-18-elevated-batch3.md)) |
-| 36 | `moldova` Moldova | 61 | ELEVATED | 21 Nov 2026 | 22d |  |  |
-| 37 | `geopolitical` Geopolitical Blocs | 60 | ELEVATED | 16 Oct 2026 | 58d |  |  |
-| 38 | `balkans` Western Balkans | 60 | ELEVATED | 3 Nov 2026 | 40d |  |  |
+| 36 | `moldova` Moldova | 61 | ELEVATED | 21 Nov 2026 | 22d |  | Possibly new (backfill) ([2026-12-18-elevated-batch4](sweeps/2026-12-18-elevated-batch4.md)) |
+| 37 | `geopolitical` Geopolitical Blocs | 60 | ELEVATED | 16 Oct 2026 | 58d |  | Not searched ([2026-12-18-elevated-batch4](sweeps/2026-12-18-elevated-batch4.md)) |
+| 38 | `balkans` Western Balkans | 60 | ELEVATED | 3 Nov 2026 | 40d |  | New material ([2026-12-18-elevated-batch4](sweeps/2026-12-18-elevated-batch4.md)) |
 | 39 | `ghana` Ghana | 58 | ELEVATED | 22 Sep 2026 | 82d |  |  |
 | 40 | `kenya` Kenya | 58 | ELEVATED | 19 Oct 2026 | 55d |  |  |
 | 41 | `south-africa` South Africa | 58 | ELEVATED | 27 Nov 2026 | 16d |  |  |
