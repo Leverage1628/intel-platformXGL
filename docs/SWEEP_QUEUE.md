@@ -10,12 +10,12 @@ A sweep is research: check current reporting, then either update the record with
 
 | # | Theater | Esc | Tier | Data as of | Behind | Horizon passed since last sweep | Latest brief |
 |---|---|---|---|---|---|---|---|
-| 1 | `iran-us` US–Israel vs. Iran | 97 | CRITICAL | 3 Dec 2026 | 10d |  | New material ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
-| 2 | `chokepoints` Maritime Chokepoints | 94 | CRITICAL | 3 Dec 2026 | 10d |  | Possibly new ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
-| 3 | `niger` Niger | 88 | CRITICAL | 3 Dec 2026 | 10d |  | Nothing new found ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
-| 4 | `myanmar` Myanmar | 88 | CRITICAL | 3 Dec 2026 | 10d |  | Nothing new found ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
-| 5 | `ukraine` Russia–Ukraine War | 85 | CRITICAL | 4 Dec 2026 | 9d |  | New material ([2026-12-17-critical](sweeps/2026-12-17-critical.md)) |
-| 6 | `drc` DRC | 82 | SEVERE | 3 Dec 2026 | 10d |  | New material ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
+| 1 | `iran-us` US–Israel vs. Iran | 97 | CRITICAL | 3 Dec 2026 | 10d |  | New material ([2026-12-22-monitor](sweeps/2026-12-22-monitor.md)) |
+| 2 | `chokepoints` Maritime Chokepoints | 94 | CRITICAL | 3 Dec 2026 | 10d |  | New material ([2026-12-22-monitor](sweeps/2026-12-22-monitor.md)) |
+| 3 | `niger` Niger | 88 | CRITICAL | 3 Dec 2026 | 10d |  | Inconclusive ([2026-12-22-monitor](sweeps/2026-12-22-monitor.md)) |
+| 4 | `myanmar` Myanmar | 88 | CRITICAL | 3 Dec 2026 | 10d |  | Possibly new ([2026-12-22-monitor](sweeps/2026-12-22-monitor.md)) |
+| 5 | `ukraine` Russia–Ukraine War | 85 | CRITICAL | 4 Dec 2026 | 9d |  | New material ([2026-12-22-monitor](sweeps/2026-12-22-monitor.md)) |
+| 6 | `drc` DRC | 82 | SEVERE | 3 Dec 2026 | 10d |  | New material ([2026-12-22-monitor](sweeps/2026-12-22-monitor.md)) |
 | 7 | `pak-afg` Pakistan–Afghanistan War | 82 | SEVERE | 3 Dec 2026 | 10d |  | New material ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
 | 8 | `lebanon` Lebanon | 78 | SEVERE | 3 Dec 2026 | 10d |  | Possibly new ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
 | 9 | `ethiopia` Ethiopia | 78 | SEVERE | 3 Dec 2026 | 10d |  | Inconclusive ([2026-12-17-monitor](sweeps/2026-12-17-monitor.md)) |
